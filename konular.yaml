@@ -1,0 +1,123 @@
+# Takip edilecek konular ve kaynaklar. Yeni konu eklemek için bir konu bloğunu kopyalayıp düzenle.
+#
+# Her konu için kaynaklar:
+#   haber_aramalari   Bing Haberler ve Google Haberler'de aranır. "pazar" haberin hangi ülke/dilden geleceğini seçer:
+#                     en-US, en-GB, en-AU, de-DE, fr-FR, es-ES, it-IT, nl-NL, zh-CN, ja-JP, ko-KR, tr-TR ...
+#   anahtar_kelimeler aşağıdaki "siteler" listesindeki uzman sitelerin haberlerinden konuyla ilgili olanları seçer
+#                     (başlıkta ya da özette geçmesi yeterli, büyük/küçük harf fark etmez).
+#   makale_aramasi    bilimsel makaleler: OpenAlex (dergiler, ChemRxiv vb.) ve arXiv. Boş bırakılabilir.
+#   patent_aramasi    patent ve faydalı modeller: Avrupa Patent Ofisi (EPO OPS, dünya geneli). EPO_OPS_KEY ve
+#                     EPO_OPS_SECRET secret'ları yoksa atlanır. Söz dizimi: ta = başlık+özet, ti = başlık.
+#   odak / haric      modelin öne çıkaracağı ve eleyeceği haber türleri.
+
+konular:
+  - ad: Sodyum iyon piller
+    haber_aramalari:
+      - { q: "sodium-ion battery", pazar: en-US }
+      - { q: "sodium-ion battery", pazar: en-GB }
+      - { q: "sodium-ion battery factory", pazar: en-US }
+      - { q: "CATL Naxtra sodium-ion", pazar: en-US }
+      - { q: "BYD sodium-ion", pazar: en-US }
+      - { q: "HiNa Battery sodium", pazar: en-US }
+      - { q: "Peak Energy sodium-ion", pazar: en-US }
+      - { q: "Faradion sodium-ion", pazar: en-GB }
+      - { q: "Natrium-Ionen-Akku", pazar: de-DE }
+      - { q: "batterie sodium-ion", pazar: fr-FR }
+      - { q: "钠离子电池", pazar: zh-CN }
+      - { q: "ナトリウムイオン電池", pazar: ja-JP }
+      - { q: "sodyum iyon pil", pazar: tr-TR }
+      - { q: "sodyum iyon batarya", pazar: tr-TR }
+    anahtar_kelimeler: ["sodium-ion", "sodium ion", "na-ion", "sodium battery", "sodium batteries",
+                        "sodium-based batter", "natrium-ionen", "natrium-ion", "natriumionen", "sodyum iyon",
+                        "sodyum-iyon", "batterie sodium", "batteries sodium", "钠离子", "钠电", "naxtra"]
+    makale_aramasi: "sodium-ion battery"
+    patent_aramasi: 'ta="sodium ion battery" or ta="sodium-ion battery" or ta="sodium ion secondary battery"'
+    odak: >-
+      teknolojik atılımlar (enerji yoğunluğu, ömür, şarj hızı, soğukta performans; katot/anot/elektrolit), seri üretim
+      ve fabrika kapasitesi, ticari ürünler (araç, şebeke depolama, ev aküsü, iki tekerlekli), hücre fiyatı ve maliyet,
+      büyük şirket anlaşmaları ve yatırımlar, devlet politikaları ve standartlar; Türkiye ile ilgili her gelişme
+    haric: sıradan ürün indirimleri, aynı basın bülteninin kopyaları, içi boş genel tanıtım yazıları, hisse fiyatı yorumları
+
+  - ad: Balkon GES (tak-çalıştır güneş sistemleri)
+    haber_aramalari:
+      - { q: "balcony solar", pazar: en-US }
+      - { q: "plug-in solar", pazar: en-US }
+      - { q: "plug-in solar bill", pazar: en-US }
+      - { q: "plug-in solar", pazar: en-GB }
+      - { q: "plug-in solar", pazar: en-AU }
+      - { q: "Balkonkraftwerk", pazar: de-DE }
+      - { q: "Balkonkraftwerk Gesetz", pazar: de-DE }
+      - { q: "Steckersolargerät Norm", pazar: de-DE }
+      - { q: "centrale solaire balcon", pazar: fr-FR }
+      - { q: "fotovoltaico da balcone", pazar: it-IT }
+      - { q: "placas solares balcón", pazar: es-ES }
+      - { q: "balkon GES", pazar: tr-TR }
+      - { q: "balkon güneş paneli", pazar: tr-TR }
+      - { q: "balkon tipi güneş enerjisi", pazar: tr-TR }
+      - { q: "lisanssız elektrik üretimi yönetmelik", pazar: tr-TR }
+    anahtar_kelimeler: ["balcony solar", "balcony pv", "balcony power", "plug-in solar", "plug-and-play solar",
+                        "plug and play solar", "plugin solar", "balkonkraftwerk", "balkon-pv", "balkon pv",
+                        "balkonsolar", "steckersolar", "stecker-solar", "mini-pv", "solaire de balcon",
+                        "solaires de balcon", "centrale de balcon", "fotovoltaico da balcone", "solar de balcón",
+                        "balkon ges", "balkon güneş", "balkon tipi"]
+    makale_aramasi: "balcony photovoltaic"
+    patent_aramasi: '(ta="balcony" and (ta="photovoltaic" or ta="solar")) or ta="plug-in photovoltaic"'
+    odak: >-
+      yasal düzenlemeler ve izinler (hangi ülke/eyalet izin verdi, watt sınırları, şebeke bağlantı ve sayaç kuralları,
+      kiracı/apartman hakları), pazar büyüklüğü ve satış rakamları, yeni teknoloji (depolamalı sistemler, mikro inverter,
+      güvenlik standartları), teşvikler; Türkiye'deki mevzuat (EPDK, lisanssız üretim) ve gelişmeler özellikle önemli
+    haric: indirim ve kampanya haberleri, "en iyi set" karşılaştırmaları, ürün testleri ve satın alma rehberleri, satış ilanları
+
+# Uzman siteler: her çalışmada son haberleri okunur, yukarıdaki anahtar kelimelerle konulara dağıtılır.
+# Yeni site eklemek için sitenin RSS adresini yaz (çoğu sitede adres sonuna /feed/ eklenerek bulunur).
+siteler:
+  # Pil ve enerji depolama
+  - { ad: Energy-Storage.news, rss: "https://www.energy-storage.news/feed/" }
+  - { ad: ESS News, rss: "https://www.ess-news.com/feed/" }
+  - { ad: Batteries News, rss: "https://batteriesnews.com/feed/" }
+  - { ad: Battery-News.de, rss: "https://battery-news.de/feed/" }
+  - { ad: CnEVPost, rss: "https://cnevpost.com/feed/" }
+  - { ad: electrive, rss: "https://www.electrive.com/feed/" }
+  - { ad: electrive.net, rss: "https://www.electrive.net/feed/" }
+  - { ad: Charged EVs, rss: "https://chargedevs.com/feed/" }
+  - { ad: InsideEVs, rss: "https://insideevs.com/rss/news/all/" }
+  - { ad: Electrek, rss: "https://electrek.co/feed/" }
+  - { ad: CleanTechnica, rss: "https://cleantechnica.com/feed/" }
+  - { ad: Interesting Engineering, rss: "https://interestingengineering.com/feed" }
+  # Güneş enerjisi
+  - { ad: pv magazine, rss: "https://www.pv-magazine.com/feed/" }
+  - { ad: pv magazine Deutschland, rss: "https://www.pv-magazine.de/feed/" }
+  - { ad: pv magazine USA, rss: "https://www.pv-magazine-usa.com/feed/" }
+  - { ad: pv magazine Australia, rss: "https://www.pv-magazine-australia.com/feed/" }
+  - { ad: pv magazine India, rss: "https://www.pv-magazine-india.com/feed/" }
+  - { ad: pv magazine France, rss: "https://www.pv-magazine.fr/feed/" }
+  - { ad: pv magazine España, rss: "https://www.pv-magazine.es/feed/" }
+  - { ad: pv magazine Italia, rss: "https://www.pv-magazine.it/feed/" }
+  - { ad: PV Tech, rss: "https://www.pv-tech.org/feed/" }
+  - { ad: Solarserver, rss: "https://www.solarserver.de/feed/" }
+  - { ad: Solar Power World, rss: "https://www.solarpowerworldonline.com/feed/" }
+  - { ad: SolarQuotes, rss: "https://www.solarquotes.com.au/blog/feed/" }
+  - { ad: RenewEconomy, rss: "https://reneweconomy.com.au/feed/" }
+  - { ad: Canary Media, rss: "https://www.canarymedia.com/rss.rss" }
+  - { ad: Renewable Energy World, rss: "https://www.renewableenergyworld.com/feed/" }
+  - { ad: Clean Energy Wire, rss: "https://www.cleanenergywire.org/rss.xml" }
+  - { ad: heise, rss: "https://www.heise.de/rss/heise-atom.xml" }
+  - { ad: t3n, rss: "https://t3n.de/rss.xml" }
+  # Türkçe
+  - { ad: Yeşil Haber, rss: "https://www.yesilhaber.net/feed/" }
+  - { ad: Yeşil Ekonomi, rss: "https://yesilekonomi.com/feed/" }
+  - { ad: Yeşil Gazete, rss: "https://www.yesilgazete.org/feed/" }
+  - { ad: Enerji Günlüğü, rss: "https://www.enerjigunlugu.net/rss" }
+  - { ad: Enerji Gazetesi, rss: "https://www.enerjigazetesi.ist/feed/" }
+  - { ad: Dünya Enerji Konseyi Türk Milli Komitesi, rss: "https://www.dunyaenerji.org.tr/feed/" }
+  - { ad: GÜNDER, rss: "https://www.gunder.org.tr/feed/" }
+  - { ad: ElektrikPort, rss: "https://www.elektrikport.com/rss" }
+  - { ad: Webtekno, rss: "https://www.webtekno.com/rss.xml" }
+  - { ad: ShiftDelete.Net, rss: "https://shiftdelete.net/feed" }
+  - { ad: DonanımHaber, rss: "https://www.donanimhaber.com/rss/tum/" }
+
+ayar:
+  siklik: gunluk            # gunluk: her sabah e-posta. haftalik: haberler her gün toplanır, e-posta haftada bir gider
+  haftalik_gun: pazartesi   # siklik haftalik ise e-postanın gideceği gün
+  konu_basina_en_fazla: 12  # e-postada konu başına en fazla öne çıkan gelişme
+  en_eski_gun: 7            # bundan eski haberler alınmaz

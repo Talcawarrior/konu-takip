@@ -1,0 +1,66 @@
+name: Konu takip
+
+on:
+  schedule:
+    - cron: "41 3 * * *"   # 03:41 UTC = 06:41 Türkiye; e-posta sabah gelir
+  workflow_dispatch:
+    inputs:
+      simdi:
+        description: "Haftalık modda bile e-postayı şimdi gönder"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: konu-takip
+  cancel-in-progress: false
+
+jobs:
+  takip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Bağımlılıklar
+        run: pip install -r requirements.txt
+
+      - name: Topla, özetle, e-postayla gönder
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SMTP_KULLANICI: ${{ secrets.SMTP_KULLANICI }}
+          SMTP_SIFRE: ${{ secrets.SMTP_SIFRE }}
+          ALICILAR: ${{ secrets.ALICILAR }}
+          SMTP_SUNUCU: ${{ secrets.SMTP_SUNUCU }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          EPO_OPS_KEY: ${{ secrets.EPO_OPS_KEY }}
+          EPO_OPS_SECRET: ${{ secrets.EPO_OPS_SECRET }}
+          SIMDI: ${{ github.event_name == 'workflow_dispatch' && inputs.simdi }}
+        run: |
+          if [ -z "${SMTP_KULLANICI}" ] || [ -z "${SMTP_SIFRE}" ]; then
+            echo "::error::SMTP_KULLANICI ve SMTP_SIFRE secret'ları eklenmemiş (Settings > Secrets and variables > Actions)"
+            exit 1
+          fi
+          if [ -z "${OPENROUTER_API_KEY}" ]; then
+            echo "::warning::OPENROUTER_API_KEY yok: özet yazılmaz, haberler yalnızca başlık olarak listelenir"
+          fi
+          if [ "${SIMDI}" = "true" ]; then
+            python -m takip --simdi
+          else
+            python -m takip
+          fi
+
+      - name: Durumu depoya kaydet
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/kaydet.sh "Konu takip: ${{ github.run_id }}"

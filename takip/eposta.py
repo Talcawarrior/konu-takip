@@ -1,0 +1,146 @@
+"""E-posta: HTML ve düz metin gövde, SMTP ile gönderim.
+
+Gmail için: SMTP_KULLANICI = Gmail adresin, SMTP_SIFRE = Google hesabında oluşturulan 16 haneli "uygulama şifresi"
+(normal Gmail şifren değil). ALICILAR boşsa e-posta SMTP_KULLANICI adresine gider.
+"""
+from __future__ import annotations
+
+import html
+import logging
+import os
+import smtplib
+import ssl
+from email.message import EmailMessage
+from email.utils import formatdate, make_msgid
+
+log = logging.getLogger(__name__)
+TUR_TR = {"haber": "Haber", "makale": "Makale", "patent": "Patent", "faydalı model": "Faydalı model"}
+RENK = {"Teknoloji": "#2563eb", "Üretim": "#7c3aed", "Pazar": "#059669", "Politika": "#d97706", "Türkiye": "#dc2626",
+        "Araştırma": "#0891b2", "Patent": "#4b5563", "Diğer": "#6b7280"}
+
+
+def _e(t) -> str:
+    return html.escape(str(t or ""), quote=True)
+
+
+def _link(k: dict) -> str:
+    u = k["url"]
+    if not u.startswith(("https://", "http://")):
+        return _e(k["baslik"])
+    return f'<a href="{_e(u)}" style="color:#1d4ed8;text-decoration:none">{_e(k["baslik"])}</a>'
+
+
+def _kaynak(k: dict) -> str:
+    parca = [TUR_TR.get(k.get("tur"), "")] if k.get("tur") != "haber" else []
+    parca += [k.get("kaynak") or "", k.get("tarih") or ""]
+    return " · ".join(p for p in parca if p)
+
+
+def html_govde(baslik: str, bolumler: list[dict], alt_not: str = "") -> str:
+    """bolumler: [{"konu": ad, "sonuc": ozet.ozetle çıktısı, "sayilar": {...}}]"""
+    H = ['<div style="font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:720px;margin:auto;'
+         'color:#111827;line-height:1.5">', f'<h1 style="font-size:22px;margin:16px 0">{_e(baslik)}</h1>']
+    for b in bolumler:
+        s, say = b["sonuc"], b.get("sayilar") or {}
+        H.append(f'<h2 style="font-size:19px;border-bottom:2px solid #e5e7eb;padding-bottom:4px;margin-top:28px">'
+                 f'{_e(b["konu"])}</h2>')
+        if say:
+            H.append('<div style="color:#6b7280;font-size:13px">' + _e(
+                f"{say.get('haber', 0)} haber · {say.get('makale', 0)} makale · "
+                f"{say.get('patent', 0)} patent/faydalı model tarandı") + "</div>")
+        if not s.get("onemli") and not s.get("diger"):
+            H.append('<p style="color:#6b7280">Bu dönemde yeni bir gelişme bulunamadı.</p>')
+            continue
+        if s.get("genel"):
+            H.append(f'<p style="background:#f3f4f6;padding:10px 12px;border-radius:6px">{_e(s["genel"])}</p>')
+        if s.get("not"):
+            H.append(f'<p style="color:#b45309;font-size:13px">{_e(s["not"])}</p>')
+        for g in s.get("onemli") or []:
+            renk = RENK.get(g["kategori"], "#6b7280")
+            yildiz = "★" * int(g.get("onem") or 0)
+            H.append('<div style="margin:14px 0;padding-left:10px;border-left:3px solid ' + renk + '">')
+            H.append(f'<div style="font-size:12px;color:{renk};font-weight:600">{_e(g["kategori"])} '
+                     f'<span style="color:#f59e0b">{yildiz}</span></div>')
+            H.append(f'<div style="font-weight:600;font-size:16px">{_e(g["baslik"])}</div>')
+            if g.get("ozet"):
+                H.append(f'<div>{_e(g["ozet"])}</div>')
+            H.append('<div style="font-size:13px;margin-top:4px">' + "<br>".join(
+                f'{_link(k)} <span style="color:#6b7280">({_e(_kaynak(k))})</span>' for k in g["kayitlar"]) + "</div>")
+            H.append("</div>")
+        diger = s.get("diger") or []
+        if diger:
+            gruplar = [("haber", "Diğer haberler"), ("makale", "Yeni bilimsel makaleler"),
+                       ("patent", "Yeni patentler ve faydalı modeller")]
+            for tur, ad in gruplar:
+                ks = [k for k in diger if (k["tur"] in ("patent", "faydalı model")) == (tur == "patent")
+                      and (tur == "patent" or k["tur"] == tur)]
+                if not ks:
+                    continue
+                H.append(f'<h3 style="font-size:15px;margin:18px 0 6px">{ad}</h3><ul style="padding-left:18px;'
+                         'margin:0">')
+                for k in ks:
+                    H.append(f'<li style="margin:3px 0;font-size:14px">{_link(k)} <span style="color:#6b7280">'
+                             f'({_e(_kaynak(k))})</span></li>')
+                H.append("</ul>")
+    if alt_not:
+        H.append(f'<p style="color:#9ca3af;font-size:12px;margin-top:32px">{_e(alt_not)}</p>')
+    H.append("</div>")
+    return "\n".join(H)
+
+
+def metin_govde(baslik: str, bolumler: list[dict], alt_not: str = "") -> str:
+    L = [baslik, "=" * len(baslik)]
+    for b in bolumler:
+        s = b["sonuc"]
+        L += ["", f"## {b['konu']}"]
+        if not s.get("onemli") and not s.get("diger"):
+            L.append("Bu dönemde yeni bir gelişme bulunamadı.")
+            continue
+        if s.get("genel"):
+            L += [s["genel"]]
+        if s.get("not"):
+            L += [s["not"]]
+        for g in s.get("onemli") or []:
+            L += ["", f"[{g['kategori']}] {g['baslik']}", g.get("ozet") or ""]
+            L += [f"  - {k['baslik']} ({_kaynak(k)}): {k['url']}" for k in g["kayitlar"]]
+        if s.get("diger"):
+            L += ["", "Diğer:"] + [f"  - {k['baslik']} ({_kaynak(k)}): {k['url']}" for k in s["diger"]]
+    if alt_not:
+        L += ["", alt_not]
+    return "\n".join(L)
+
+
+def ayarlar() -> dict:
+    kul = os.environ.get("SMTP_KULLANICI", "").strip()
+    alicilar = [a.strip() for a in os.environ.get("ALICILAR", "").replace(";", ",").split(",") if a.strip()]
+    return {"sunucu": os.environ.get("SMTP_SUNUCU", "").strip() or "smtp.gmail.com",
+            "port": int(os.environ.get("SMTP_PORT", "").strip() or 465),
+            "kullanici": kul, "sifre": os.environ.get("SMTP_SIFRE", "").replace(" ", "").strip(),
+            "alicilar": alicilar or ([kul] if kul else [])}
+
+
+def gonder(konu: str, html_: str, metin: str, a: dict | None = None, smtp_sinifi=None) -> None:
+    a = a or ayarlar()
+    if not (a["kullanici"] and a["sifre"]):
+        raise RuntimeError("SMTP_KULLANICI ve SMTP_SIFRE secret'ları eklenmemiş")
+    m = EmailMessage()
+    m["Subject"] = konu
+    m["From"] = a["kullanici"]
+    m["To"] = ", ".join(a["alicilar"])
+    m["Date"] = formatdate(localtime=False)
+    m["Message-ID"] = make_msgid(domain="konu-takip")
+    m.set_content(metin)
+    m.add_alternative(html_, subtype="html")
+    ctx = ssl.create_default_context()
+    if smtp_sinifi is None:
+        smtp_sinifi = smtplib.SMTP_SSL if a["port"] == 465 else smtplib.SMTP
+    if smtp_sinifi is smtplib.SMTP_SSL:
+        conn = smtp_sinifi(a["sunucu"], a["port"], context=ctx, timeout=60)
+    else:
+        conn = smtp_sinifi(a["sunucu"], a["port"], timeout=60)
+        if a["port"] != 465:
+            conn.starttls(context=ctx)
+    with conn:
+        conn.login(a["kullanici"], a["sifre"])
+        conn.send_message(m)
+    log.info("E-posta gönderildi (%d alıcı)", len(a["alicilar"]))
