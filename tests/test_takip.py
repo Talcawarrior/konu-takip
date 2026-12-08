@@ -326,3 +326,40 @@ def test_real_config_is_valid():
     assert len(a["konular"]) >= 2 and all(s["rss"].startswith("https://") for s in a["siteler"])
     for k in a["konular"]:
         assert k["ad"] and k["anahtar_kelimeler"] and all(h["q"] and h["pazar"] for h in k["haber_aramalari"])
+
+
+# ---------------------------------------------------------------------------- mevzuat
+def test_resmi_gazete_index_parsed():
+    sayfa = ('<html><body><a href="20261205.pdf"></a>'
+             '<a href="20261205-10.htm">–– Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinde Değişiklik</a>'
+             '<a href="http://www.resmigazete.gov.tr/main.aspx?home=x">a - Yargı İlânları</a>'
+             '<a href="20261205-12.pdf">–– Enerji Piyasası Düzenleme Kurulunun Kararları</a></body></html>')
+    bugun = BUGUN.strftime("%Y%m%d")
+    s = Sess({f"{bugun}.htm": R(200, sayfa.encode("cp1254"))})
+    ks = kaynaklar.resmi_gazete(s, D())
+    assert [k["baslik"] for k in ks] == ["Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinde Değişiklik",
+                                         "Enerji Piyasası Düzenleme Kurulunun Kararları"]
+    assert ks[0]["url"].endswith(f"/{BUGUN:%Y}/{BUGUN:%m}/20261205-10.htm") and ks[0]["tur"] == "mevzuat"
+    assert ks[0]["tarih"] == D()
+    assert len(kaynaklar.resmi_gazete(Sess({}), D(2))) == 0  # yayımlanmamış gün: hata değil
+
+
+def test_federal_register_parsed():
+    data = {"results": [{"title": "Hazardous Materials", "type": "Proposed Rule", "publication_date": D(),
+                         "html_url": "https://www.federalregister.gov/documents/x", "abstract": "a",
+                         "agencies": [{"name": "PHMSA"}]}]}
+    ks = kaynaklar.federal_register(Sess({"federalregister": R(200, b"{}", data)}), '"sodium-ion"', D(7))
+    assert ks[0]["baslik"] == "Hazardous Materials (Proposed Rule)" and "PHMSA" in ks[0]["kaynak"]
+    assert kaynaklar.federal_register(Sess({}), "", D(7)) == []
+
+
+def test_feed_dates_iso_and_dc():
+    from takip.kaynaklar import _date
+    assert _date("2026-12-07") == "2026-12-07" and _date("2026-12-07T10:00:00Z") == "2026-12-07"
+    assert _date("Mon, 07 Dec 2026 00:00:00 +0100") == "2026-12-06" and _date("bozuk") is None
+
+
+def test_mevzuat_first_and_old_items_dropped(tmp_path):
+    ks = [{"baslik": "sodium-ion x", "ozet": "", "tarih": D(), "tur": "haber"},
+          {"baslik": "Yönetmelik", "ozet": "", "tarih": D(2), "tur": "mevzuat"}]
+    assert sirala(ks, ["sodium-ion"])[0]["tur"] == "mevzuat"

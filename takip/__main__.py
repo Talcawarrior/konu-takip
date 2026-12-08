@@ -36,7 +36,22 @@ def ayar_oku(kok: Path = KOK) -> dict:
     return a
 
 
-def topla(sess, ayar: dict, since: str, site_kayitlari: list[dict]) -> dict[str, list[dict]]:
+def resmi_oku(sess, ayar: dict, since: str) -> list[dict]:
+    """Resmî gazeteler (her çalışmada bir kez); konulara mevzuat kelimeleriyle dağıtılır."""
+    rk = ayar.get("resmi_kaynaklar") or {}
+    isler = []
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        if rk.get("resmi_gazete", True):
+            isler.append(ex.submit(kaynaklar.resmi_gazete, sess, since))
+        if rk.get("eurlex", True):
+            isler.append(ex.submit(kaynaklar.eurlex, sess))
+        if rk.get("bgbl", True):
+            isler.append(ex.submit(kaynaklar.bgbl, sess))
+        return [k for f in isler for k in f.result()]
+
+
+def topla(sess, ayar: dict, since: str, site_kayitlari: list[dict],
+          resmi: list[dict] | None = None) -> dict[str, list[dict]]:
     """Konu adı -> ham kayıtlar."""
     ops = (os.environ.get("EPO_OPS_KEY", "").strip(), os.environ.get("EPO_OPS_SECRET", "").strip())
     out = {}
@@ -49,11 +64,16 @@ def topla(sess, ayar: dict, since: str, site_kayitlari: list[dict]) -> dict[str,
             if konu.get("makale_aramasi"):
                 isler.append(ex.submit(kaynaklar.openalex, sess, konu["makale_aramasi"], since))
                 isler.append(ex.submit(kaynaklar.arxiv, sess, konu["makale_aramasi"], since))
+            mev = konu.get("mevzuat") or {}
+            if mev.get("federal_register") and (ayar.get("resmi_kaynaklar") or {}).get("federal_register", True):
+                isler.append(ex.submit(kaynaklar.federal_register, sess, mev["federal_register"], since))
             if konu.get("patent_aramasi"):
                 isler.append(ex.submit(kaynaklar.patentler, sess, konu["patent_aramasi"], since, *ops))
             ham = [k for f in isler for k in f.result()]
         kel = konu.get("anahtar_kelimeler") or []
         ham += [dict(k) for k in site_kayitlari if kel and kaynaklar.eslesir(k, kel)]
+        mkel = (konu.get("mevzuat") or {}).get("kelimeler") or []
+        ham += [dict(k) for k in resmi or [] if mkel and kaynaklar.eslesir(k, mkel)]
         out[konu["ad"]] = [k for k in ham if not k.get("tarih") or k["tarih"] >= since]
     return out
 
@@ -66,11 +86,10 @@ def siteleri_oku(sess, ayar: dict) -> list[dict]:
 
 
 def sirala(kayitlar: list[dict], kelimeler: list[str]) -> list[dict]:
-    """Anahtar kelimeyi içerenler önce, sonra diğerleri; her grupta en yeni önce."""
+    """Önce mevzuat, sonra anahtar kelimeyi içerenler, sonra diğerleri; her grupta en yeni önce."""
     yeni = sorted(kayitlar, key=lambda k: k.get("tarih") or "", reverse=True)
-    if not kelimeler:
-        return yeni
-    return sorted(yeni, key=lambda k: not kaynaklar.eslesir(k, kelimeler))
+    return sorted(yeni, key=lambda k: (k.get("tur") != "mevzuat",
+                                       bool(kelimeler) and not kaynaklar.eslesir(k, kelimeler)))
 
 
 def gonderme_gunu(ayar: dict, bugun_: dt.date) -> bool:
@@ -97,7 +116,9 @@ def calistir(argv: list[str] | None = None, kok: Path = KOK, sess=None, model: M
 
     site = siteleri_oku(sess, ayar)
     log.info("Site akışları: %d kayıt", len(site))
-    ham = topla(sess, ayar, since, site)
+    resmi = resmi_oku(sess, ayar, since)
+    log.info("Resmî gazeteler: %d kayıt", len(resmi))
+    ham = topla(sess, ayar, since, site, resmi)
     for ad, ks in ham.items():
         havuz = [k for k in durum.bekleyen.get(ad, []) if (k.get("tarih") or gun) >= (
             dt.date.today() - dt.timedelta(days=max(eski, 14))).isoformat()]
@@ -120,6 +141,7 @@ def calistir(argv: list[str] | None = None, kok: Path = KOK, sess=None, model: M
         sonuc = ozetle(model, konu, ks, en_fazla, durum.gecmis(konu["ad"])) if ks else \
             {"genel": "", "onemli": [], "diger": [], "girdi": [], "not": ""}
         say = {"haber": sum(k["tur"] == "haber" for k in ks), "makale": sum(k["tur"] == "makale" for k in ks),
+               "mevzuat": sum(k["tur"] == "mevzuat" for k in ks),
                "patent": sum(k["tur"] in ("patent", "faydalı model") for k in ks)}
         bolumler.append({"konu": konu["ad"], "konu_ayar": konu, "sonuc": sonuc, "sayilar": say})
 

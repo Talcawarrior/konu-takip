@@ -14,8 +14,9 @@ from email.message import EmailMessage
 from email.utils import formatdate, make_msgid
 
 log = logging.getLogger(__name__)
-TUR_TR = {"haber": "Haber", "makale": "Makale", "patent": "Patent", "faydalı model": "Faydalı model"}
-RENK = {"Teknoloji": "#2563eb", "Üretim": "#7c3aed", "Pazar": "#059669", "Politika": "#d97706", "Türkiye": "#dc2626",
+TUR_TR = {"haber": "Haber", "makale": "Makale", "patent": "Patent", "faydalı model": "Faydalı model",
+          "mevzuat": "Mevzuat"}
+RENK = {"Teknoloji": "#2563eb", "Üretim": "#7c3aed", "Pazar": "#059669", "Politika": "#d97706", "Türkiye": "#dc2626", "Mevzuat": "#be123c",
         "Araştırma": "#0891b2", "Patent": "#4b5563", "Diğer": "#6b7280"}
 
 
@@ -47,7 +48,8 @@ def html_govde(baslik: str, bolumler: list[dict], alt_not: str = "") -> str:
         if say:
             H.append('<div style="color:#6b7280;font-size:13px">' + _e(
                 f"{say.get('haber', 0)} haber · {say.get('makale', 0)} makale · "
-                f"{say.get('patent', 0)} patent/faydalı model tarandı") + "</div>")
+                f"{say.get('patent', 0)} patent/faydalı model · {say.get('mevzuat', 0)} mevzuat kaydı tarandı")
+                     + "</div>")
         if not s.get("onemli") and not s.get("diger"):
             H.append('<p style="color:#6b7280">Bu dönemde yeni bir gelişme bulunamadı.</p>')
             continue
@@ -69,11 +71,10 @@ def html_govde(baslik: str, bolumler: list[dict], alt_not: str = "") -> str:
             H.append("</div>")
         diger = s.get("diger") or []
         if diger:
-            gruplar = [("haber", "Diğer haberler"), ("makale", "Yeni bilimsel makaleler"),
-                       ("patent", "Yeni patentler ve faydalı modeller")]
+            gruplar = [("mevzuat", "Diğer mevzuat"), ("haber", "Diğer haberler"),
+                       ("makale", "Yeni bilimsel makaleler"), ("patent", "Yeni patentler ve faydalı modeller")]
             for tur, ad in gruplar:
-                ks = [k for k in diger if (k["tur"] in ("patent", "faydalı model")) == (tur == "patent")
-                      and (tur == "patent" or k["tur"] == tur)]
+                ks = [k for k in diger if (k["tur"] if k["tur"] != "faydalı model" else "patent") == tur]
                 if not ks:
                     continue
                 H.append(f'<h3 style="font-size:15px;margin:18px 0 6px">{ad}</h3><ul style="padding-left:18px;'

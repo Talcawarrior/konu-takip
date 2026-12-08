@@ -27,11 +27,15 @@ def _clean(t: str | None, limit: int = 400) -> str:
 
 
 def _date(s: str | None) -> str | None:
+    """RFC 822 (RSS) ya da ISO (2026-12-07) tarih -> 2026-12-07."""
     if not s:
         return None
+    s = s.strip()
+    if re.match(r"\d{4}-\d{2}-\d{2}", s):
+        return s[:10]
     try:
         return email.utils.parsedate_to_datetime(s).astimezone(dt.timezone.utc).date().isoformat()
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, IndexError):
         return None
 
 
@@ -140,6 +144,7 @@ def openalex(sess, q: str, since: str, n: int = 25) -> list[dict]:
 
 # ---------------------------------------------------------------------------- site RSS akışları
 _ATOM = "{http://www.w3.org/2005/Atom}"
+_DC = "{http://purl.org/dc/elements/1.1/}"
 
 
 def rss(sess, url: str, ad: str) -> list[dict]:
@@ -157,7 +162,7 @@ def rss(sess, url: str, ad: str) -> list[dict]:
         if link.startswith("http"):
             out.append({"tur": "haber", "baslik": _clean(it.findtext("title"), 300), "url": link,
                         "ozet": _clean(it.findtext("description")), "kaynak": ad,
-                        "tarih": _date(it.findtext("pubDate")), "dil": ""})
+                        "tarih": _date(it.findtext("pubDate") or it.findtext(_DC + "date")), "dil": ""})
     for it in root.iter(_ATOM + "entry"):
         link = ""
         for l in it.findall(_ATOM + "link"):
@@ -282,4 +287,75 @@ def patentler(sess, cql: str, since: str, key: str | None, secret: str | None, n
                     "url": f"https://worldwide.espacenet.com/patent/search?q=pn%3D{ulke}{no}{tur}",
                     "ozet": _clean(abst, 600), "kaynak": f"{ulke}{no}{tur}", "tarih": tarih, "dil": "en",
                     "aile": str(aile) if aile else None})
+    return out
+
+
+# ---------------------------------------------------------------------------- resmî mevzuat
+def _mevzuat(baslik, url, kaynak, tarih, ozet="") -> dict:
+    return {"tur": "mevzuat", "baslik": _clean(baslik, 400), "url": url, "ozet": _clean(ozet, 500),
+            "kaynak": kaynak, "tarih": tarih, "dil": ""}
+
+
+def resmi_gazete(sess, since: str) -> list[dict]:
+    """T.C. Resmî Gazete: `since` gününden bugüne her günün fihristi (yönetmelikler, kararlar, EPDK kararları)."""
+    out = []
+    gun = dt.date.fromisoformat(since)
+    while gun <= dt.date.today():
+        base = f"https://www.resmigazete.gov.tr/eskiler/{gun:%Y}/{gun:%m}/"
+        try:
+            r = sess.get(f"{base}{gun:%Y%m%d}.htm", timeout=30, headers={"User-Agent": UA})
+            if r.status_code == 200:
+                t = r.content.decode("cp1254", "replace")
+                for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', t, re.S | re.I):
+                    href, ad = m.group(1), _clean(m.group(2), 400).lstrip("–- ").strip()
+                    if len(ad) < 15 or "main.aspx" in href or "Döviz Kurları" in ad:
+                        continue
+                    url = href if href.startswith("http") else base + href.lstrip("./")
+                    out.append(_mevzuat(ad, url, "Resmî Gazete (TR)", gun.isoformat()))
+        except requests.RequestException as e:
+            log.warning("Resmî Gazete %s okunamadı: %s", gun, type(e).__name__)
+        gun += dt.timedelta(days=1)
+    return out
+
+
+EURLEX = {165: "AB Resmî Gazetesi (L)", 161: "AB Komisyonu teklifi"}
+
+
+def eurlex(sess) -> list[dict]:
+    out = []
+    for rid, ad in EURLEX.items():
+        for k in rss(sess, f"https://eur-lex.europa.eu/EN/display-feed.rss?rssId={rid}", ad):
+            baslik = re.sub(r"^CELEX:\S+:\s*", "", k["baslik"])
+            out.append(_mevzuat(baslik, k["url"].replace("/./", "/"), ad, k["tarih"], k["ozet"]))
+    return out
+
+
+def bgbl(sess) -> list[dict]:
+    """Almanya Federal Resmî Gazetesi (Bundesgesetzblatt)."""
+    return [_mevzuat(k["baslik"], k["url"], "Bundesgesetzblatt (DE)", k["tarih"], k["ozet"])
+            for k in rss(sess, "https://www.recht.bund.de/rss/feeds/rss_bgbl-1-2.xml", "Bundesgesetzblatt")]
+
+
+def federal_register(sess, terim: str, since: str) -> list[dict]:
+    """ABD Federal Register: federal kurumların kural, teklif ve duyuruları."""
+    if not terim:
+        return []
+    params = [("conditions[term]", terim), ("conditions[publication_date][gte]", since), ("order", "newest"),
+              ("per_page", 50)] + [("fields[]", f) for f in ("title", "publication_date", "html_url", "type",
+                                                               "abstract", "agencies")]
+    try:
+        r = sess.get("https://www.federalregister.gov/api/v1/documents.json", params=params, timeout=60,
+                     headers={"User-Agent": UA})
+        r.raise_for_status()
+        res = r.json().get("results") or []
+    except (requests.RequestException, ValueError) as e:
+        log.warning("Federal Register okunamadı: %s", type(e).__name__)
+        return []
+    out = []
+    for d in res:
+        kurum = ", ".join(a.get("name", "") for a in (d.get("agencies") or []) if isinstance(a, dict))[:80]
+        if d.get("html_url") and d.get("title"):
+            out.append(_mevzuat(f"{d['title']} ({d.get('type', '')})", d["html_url"],
+                                f"Federal Register (ABD){' · ' + kurum if kurum else ''}",
+                                d.get("publication_date"), d.get("abstract") or ""))
     return out

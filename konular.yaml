@@ -8,6 +8,9 @@
 #   makale_aramasi    bilimsel makaleler: OpenAlex (dergiler, ChemRxiv vb.) ve arXiv. Boş bırakılabilir.
 #   patent_aramasi    patent ve faydalı modeller: Avrupa Patent Ofisi (EPO OPS, dünya geneli). EPO_OPS_KEY ve
 #                     EPO_OPS_SECRET secret'ları yoksa atlanır. Söz dizimi: ta = başlık+özet, ti = başlık.
+#   mevzuat           kanun, yönetmelik ve kararlar. "kelimeler": Türkiye Resmî Gazetesi, AB Resmî Gazetesi (EUR-Lex)
+#                     ve Almanya Federal Resmî Gazetesi (BGBl) başlıklarında aranır; geniş tutulabilir, ilgisizleri
+#                     model eler. "federal_register": ABD Federal Register araması.
 #   odak / haric      modelin öne çıkaracağı ve eleyeceği haber türleri.
 
 konular:
@@ -27,11 +30,18 @@ konular:
       - { q: "ナトリウムイオン電池", pazar: ja-JP }
       - { q: "sodyum iyon pil", pazar: tr-TR }
       - { q: "sodyum iyon batarya", pazar: tr-TR }
+      - { q: "EU Battery Regulation", pazar: en-GB }
+      - { q: "Batterieverordnung", pazar: de-DE }
+      - { q: "enerji depolama yönetmeliği", pazar: tr-TR }
     anahtar_kelimeler: ["sodium-ion", "sodium ion", "na-ion", "sodium battery", "sodium batteries",
                         "sodium-based batter", "natrium-ionen", "natrium-ion", "natriumionen", "sodyum iyon",
                         "sodyum-iyon", "batterie sodium", "batteries sodium", "钠离子", "钠电", "naxtra"]
     makale_aramasi: "sodium-ion battery"
     patent_aramasi: 'ta="sodium ion battery" or ta="sodium-ion battery" or ta="sodium ion secondary battery"'
+    mevzuat:
+      kelimeler: ["batarya", "akümülatör", "piller", "enerji depolama", "depolama tesis",
+                  "batter", "energy storage", "sodium", "Batterie", "Energiespeicher", "Speicher"]
+      federal_register: '"sodium-ion" OR "sodium ion battery" OR "battery energy storage"'
     odak: >-
       teknolojik atılımlar (enerji yoğunluğu, ömür, şarj hızı, soğukta performans; katot/anot/elektrolit), seri üretim
       ve fabrika kapasitesi, ticari ürünler (araç, şebeke depolama, ev aküsü, iki tekerlekli), hücre fiyatı ve maliyet,
@@ -55,6 +65,9 @@ konular:
       - { q: "balkon güneş paneli", pazar: tr-TR }
       - { q: "balkon tipi güneş enerjisi", pazar: tr-TR }
       - { q: "lisanssız elektrik üretimi yönetmelik", pazar: tr-TR }
+      - { q: "plug-in solar law signed", pazar: en-US }
+      - { q: "Solarpaket Balkonkraftwerk Bundestag", pazar: de-DE }
+      - { q: "EPDK güneş enerjisi kararı", pazar: tr-TR }
     anahtar_kelimeler: ["balcony solar", "balcony pv", "balcony power", "plug-in solar", "plug-and-play solar",
                         "plug and play solar", "plugin solar", "balkonkraftwerk", "balkon-pv", "balkon pv",
                         "balkonsolar", "steckersolar", "stecker-solar", "mini-pv", "solaire de balcon",
@@ -62,6 +75,13 @@ konular:
                         "balkon ges", "balkon güneş", "balkon tipi"]
     makale_aramasi: "balcony photovoltaic"
     patent_aramasi: '(ta="balcony" and (ta="photovoltaic" or ta="solar")) or ta="plug-in photovoltaic"'
+    mevzuat:
+      kelimeler: ["lisanssız", "elektrik piyasası", "yenilenebilir", "güneş enerjisi", "elektrik üretim",
+                  "Enerji Piyasası Düzenleme Kurulu", "mahsuplaşma", "öz tüketim", "çatı",
+                  "photovoltaic", "solar", "renewable energy", "electricity market", "prosumer", "self-consumption",
+                  "energy performance of buildings", "Photovoltaik", "Steckersolar", "Balkonkraftwerk",
+                  "Erneuerbare-Energien", "Energiewirtschaft", "Messstellenbetrieb", "Wohnungseigentum"]
+      federal_register: '"plug-in solar" OR "balcony solar" OR "portable solar"'
     odak: >-
       yasal düzenlemeler ve izinler (hangi ülke/eyalet izin verdi, watt sınırları, şebeke bağlantı ve sayaç kuralları,
       kiracı/apartman hakları), pazar büyüklüğü ve satış rakamları, yeni teknoloji (depolamalı sistemler, mikro inverter,
@@ -115,6 +135,13 @@ siteler:
   - { ad: Webtekno, rss: "https://www.webtekno.com/rss.xml" }
   - { ad: ShiftDelete.Net, rss: "https://shiftdelete.net/feed" }
   - { ad: DonanımHaber, rss: "https://www.donanimhaber.com/rss/tum/" }
+
+# Resmî gazeteler (yukarıdaki mevzuat kelimeleriyle süzülür). Kapatmak için false yap.
+resmi_kaynaklar:
+  resmi_gazete: true       # T.C. Resmî Gazete (yönetmelikler, EPDK kararları)
+  eurlex: true             # AB Resmî Gazetesi ve Komisyon teklifleri
+  bgbl: true               # Almanya Bundesgesetzblatt
+  federal_register: true   # ABD Federal Register
 
 ayar:
   siklik: gunluk            # gunluk: her sabah e-posta. haftalik: haberler her gün toplanır, e-posta haftada bir gider

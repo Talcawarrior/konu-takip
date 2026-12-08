@@ -12,6 +12,7 @@ Her şey GitHub'ın sunucularında ücretsiz çalışır; bilgisayarının açı
 |---|---|
 | Bing Haberler ve Google Haberler | Her dilde ve ülkede haberler: İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca, Çince, Japonca, Türkçe. Aramalarda şirket adları (CATL, BYD, HiNa...) ve mevzuat terimleri de var. |
 | 41 uzman site | Pil, güneş enerjisi ve enerji haber sitelerinin RSS akışları (Energy-Storage.news, pv magazine'in 8 ülke baskısı, CnEVPost, electrive, Solarserver, heise, Yeşil Haber, Enerji Günlüğü...). Konuyla ilgili haberler anahtar kelimelerle seçilir. |
+| Resmî gazeteler | Kanun, yönetmelik ve kararlar: **T.C. Resmî Gazete** (EPDK kararları dahil), **AB Resmî Gazetesi** ve Komisyon teklifleri (EUR-Lex), **Almanya Bundesgesetzblatt**, **ABD Federal Register**. Konuyla ilgili olanlar geniş bir kelime listesiyle seçilir, ilgisizleri model eler. ABD eyalet yasaları ve Çin politikaları haber aramalarıyla takip edilir. |
 | OpenAlex ve arXiv | Bilimsel makaleler: dergiler, ChemRxiv ve arXiv ön baskıları. |
 | Avrupa Patent Ofisi (EPO OPS) | Dünya genelinde yeni patent ve **faydalı model** yayınları (Çin, Almanya, Japonya, Kore, Türkiye dahil). İsteğe bağlı, ücretsiz kayıt gerekir. |
 
@@ -74,6 +75,7 @@ GitHub'da `konular.yaml` dosyasını aç, kalem simgesine bas, düzenle, **Commi
 - `haber_aramalari`: aranacak ifadeler ve ülke/dil (`pazar`).
 - `anahtar_kelimeler`: uzman sitelerden hangi haberlerin bu konuya ait olduğu.
 - `makale_aramasi`, `patent_aramasi`: bilimsel makale ve patent araması.
+- `mevzuat`: resmî gazetelerde aranacak kelimeler (Türkçe, İngilizce, Almanca) ve ABD Federal Register araması.
 - `odak` ve `haric`: neyin önemli sayılacağı, neyin eleneceği (ör. indirim haberleri).
 
 E-postayı haftada bir almak için en alttaki `siklik: gunluk` satırını `siklik: haftalik` yap. Haberler yine her
