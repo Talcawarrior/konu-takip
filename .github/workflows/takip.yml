@@ -36,6 +36,8 @@ jobs:
 
       - name: Topla, özetle, e-postayla gönder
         env:
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+          OPENCODE_MODELLER: ${{ vars.OPENCODE_MODELLER }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           SMTP_KULLANICI: ${{ secrets.SMTP_KULLANICI }}
           SMTP_SIFRE: ${{ secrets.SMTP_SIFRE }}
@@ -50,8 +52,8 @@ jobs:
             echo "::error::SMTP_KULLANICI ve SMTP_SIFRE secret'ları eklenmemiş (Settings > Secrets and variables > Actions)"
             exit 1
           fi
-          if [ -z "${OPENROUTER_API_KEY}" ]; then
-            echo "::warning::OPENROUTER_API_KEY yok: özet yazılmaz, haberler yalnızca başlık olarak listelenir"
+          if [ -z "${OPENCODE_API_KEY}" ] && [ -z "${OPENROUTER_API_KEY}" ]; then
+            echo "::warning::OPENCODE_API_KEY ya da OPENROUTER_API_KEY yok: özet yazılmaz, haberler yalnızca başlık olarak listelenir"
           fi
           if [ "${SIMDI}" = "true" ]; then
             python -m takip --simdi

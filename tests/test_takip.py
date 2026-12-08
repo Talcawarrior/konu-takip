@@ -363,3 +363,52 @@ def test_mevzuat_first_and_old_items_dropped(tmp_path):
     ks = [{"baslik": "sodium-ion x", "ozet": "", "tarih": D(), "tur": "haber"},
           {"baslik": "Yönetmelik", "ozet": "", "tarih": D(2), "tur": "mevzuat"}]
     assert sirala(ks, ["sodium-ion"])[0]["tur"] == "mevzuat"
+
+
+# ---------------------------------------------------------------------------- model sağlayıcıları
+class MSess:
+    def __init__(self, cevaplar):
+        self.cevaplar, self.posts = list(cevaplar), []
+
+    def get(self, *a, **k):
+        return R(404, b"")
+
+    def post(self, url, headers=None, data=None, timeout=None):
+        self.posts.append((url, headers, json.loads(data)))
+        return self.cevaplar.pop(0)
+
+
+def ok(icerik):
+    return R(200, b"x", {"choices": [{"message": {"content": icerik}}]})
+
+
+def test_opencode_preferred_and_falls_back(monkeypatch):
+    from takip.model import Model
+    monkeypatch.delenv("OPENCODE_MODELLER", raising=False)
+    s = MSess([R(403, b"region not allowed"), R(400, b"response_format not supported"), ok('{"a": 1}')])
+    m = Model(sess=s, key="or-key", opencode_key="oc_sk_x", bekle=lambda x: None)
+    assert m.saglayici == "opencode" and m.json_sor("s", "u") == {"a": 1}
+    urls = {u for u, _, _ in s.posts}
+    assert urls == {"https://opencode.ai/inference/openai/v1/chat/completions"}
+    assert [p["model"] for _, _, p in s.posts] == ["glm-5.3-flash", "deepseek-v4.1-flash", "deepseek-v4.1-flash"]
+    assert "response_format" not in s.posts[2][2] and s.posts[0][1]["Authorization"] == "Bearer oc_sk_x"
+    assert "models" not in s.posts[0][2]
+
+
+def test_opencode_no_credit_and_custom_models(monkeypatch):
+    from takip.model import Model
+    monkeypatch.setenv("OPENCODE_MODELLER", "kimi-k3, glm-5.3")
+    s = MSess([R(402, b"insufficient balance")])
+    m = Model(sess=s, key="", opencode_key="oc_sk_x", bekle=lambda x: None)
+    with pytest.raises(ModelYok, match="kredi"):
+        m.json_sor("s", "u")
+    assert s.posts[0][2]["model"] == "kimi-k3"
+
+
+def test_openrouter_when_no_opencode_key():
+    from takip.model import Model
+    s = MSess([ok('{"b": 2}')])
+    m = Model(sess=s, key="or-key", opencode_key="", bekle=lambda x: None)
+    assert m.saglayici == "openrouter" and m.json_sor("s", "u") == {"b": 2}
+    assert s.posts[0][0] == "https://openrouter.ai/api/v1/chat/completions"
+    assert not Model(sess=s, key="", opencode_key="").var

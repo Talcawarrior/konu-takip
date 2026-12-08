@@ -1,6 +1,11 @@
-"""OpenRouter'ın ücretsiz (":free") modelleri. Anahtar: OPENROUTER_API_KEY.
+"""Özetleri yazan model. İki sağlayıcıdan biri kullanılır:
 
-Konu başına günde bir istek yapılır; ücretsiz hesabın günlük 50 istek sınırının çok altında kalır.
+- OpenCode (OPENCODE_API_KEY varsa): ücretli ama çok ucuz modeller (varsayılan GLM-5.3-Flash). OpenCode'un ücretsiz
+  modelleri yalnızca OpenCode uygulamasının içinden çalışır, dışarıdan 403 verir; bu yüzden burada ücretli modeller
+  kullanılır. Modeller OPENCODE_MODELLER ile değiştirilebilir (virgülle, sırayla denenir).
+- OpenRouter (OPENROUTER_API_KEY): ücretsiz (":free") modeller.
+
+Konu başına günde bir istek yapılır.
 """
 from __future__ import annotations
 
@@ -17,6 +22,9 @@ BASE = "https://openrouter.ai/api/v1"
 TERCIH = ["google/gemma-4-31b-it", "nvidia/nemotron-3-ultra", "nvidia/nemotron-3.5-super", "google/gemma-4-26b",
           "deepseek/", "qwen/", "meta-llama/"]
 ROUTER = "openrouter/free"
+OPENCODE = "https://opencode.ai/inference/openai/v1/chat/completions"
+OPENCODE_MODELLER = ["glm-5.3-flash", "deepseek-v4.1-flash", "glm-5.3"]
+UA = "konu-takip/1.0"
 
 
 class ModelYok(RuntimeError):
@@ -40,22 +48,34 @@ def extract_json(text: str):
 
 
 class Model:
-    def __init__(self, sess=None, key: str | None = None, bekle=time.sleep):
-        self.key = key if key is not None else os.environ.get("OPENROUTER_API_KEY", "").strip()
+    def __init__(self, sess=None, key: str | None = None, bekle=time.sleep, opencode_key: str | None = None):
+        self.oc_key = (opencode_key if opencode_key is not None else os.environ.get("OPENCODE_API_KEY", "")).strip()
+        self.key = (key if key is not None else os.environ.get("OPENROUTER_API_KEY", "")).strip()
         self.sess = sess or requests.Session()
         self.bekle = bekle
         self._zincir: list[str] | None = None
         self.istek = 0
 
     @property
+    def saglayici(self) -> str:
+        return "opencode" if self.oc_key else ("openrouter" if self.key else "")
+
+    @property
     def var(self) -> bool:
-        return bool(self.key)
+        return bool(self.saglayici)
 
     def _h(self) -> dict:
-        return {"Authorization": f"Bearer {self.key}", "Content-Type": "application/json", "X-Title": "konu-takip"}
+        if self.saglayici == "opencode":
+            return {"Authorization": f"Bearer {self.oc_key}", "Content-Type": "application/json", "User-Agent": UA}
+        return {"Authorization": f"Bearer {self.key}", "Content-Type": "application/json", "X-Title": "konu-takip",
+                "User-Agent": UA}
 
     def zincir(self) -> list[str]:
         if self._zincir is None:
+            if self.saglayici == "opencode":
+                env = [m.strip() for m in os.environ.get("OPENCODE_MODELLER", "").split(",") if m.strip()]
+                self._zincir = env or list(OPENCODE_MODELLER)
+                return self._zincir
             models = []
             for path, h in (("/models/user", self._h()), ("/models", {})):
                 try:
@@ -77,11 +97,16 @@ class Model:
             self._zincir = secilen[:3] or [ROUTER]
         return self._zincir
 
-    def json_sor(self, sistem: str, kullanici: str, max_tokens: int = 8000) -> dict:
-        if not self.key:
-            raise ModelYok("OPENROUTER_API_KEY tanımlı değil")
+    def _denemeler(self) -> tuple[str, list[list[str]]]:
+        if self.saglayici == "opencode":
+            return OPENCODE, [[m] for m in self.zincir()]  # OpenCode'da modeller tek tek denenir
         zincir = self.zincir()
-        denemeler = [zincir] + ([[ROUTER]] if ROUTER not in zincir else [])
+        return BASE + "/chat/completions", [zincir] + ([[ROUTER]] if ROUTER not in zincir else [])
+
+    def json_sor(self, sistem: str, kullanici: str, max_tokens: int = 8000) -> dict:
+        if not self.var:
+            raise ModelYok("OPENCODE_API_KEY ya da OPENROUTER_API_KEY tanımlı değil")
+        url, denemeler = self._denemeler()
         son = ""
         for models in denemeler:
             payload = {"model": models[0], "messages": [{"role": "system", "content": sistem},
@@ -94,8 +119,7 @@ class Model:
                     self.bekle(wait)
                 try:
                     self.istek += 1
-                    r = self.sess.post(BASE + "/chat/completions", headers=self._h(), data=json.dumps(payload),
-                                       timeout=300)
+                    r = self.sess.post(url, headers=self._h(), data=json.dumps(payload), timeout=300)
                 except requests.RequestException as e:
                     son = f"bağlantı hatası: {type(e).__name__}"
                     continue
@@ -105,21 +129,27 @@ class Model:
                         content = data["choices"][0]["message"]["content"]
                         return extract_json(content)
                     except (ValueError, KeyError, IndexError, TypeError) as e:
-                        son = f"cevap okunamadı: {type(e).__name__}"
+                        son = f"{models[0]}: cevap okunamadı ({type(e).__name__})"
                         break
                 body = r.text[:300]
-                if r.status_code == 429:
-                    if "per-day" in body or r.headers.get("X-RateLimit-Remaining") == "0":
-                        raise ModelYok("OpenRouter günlük ücretsiz istek sınırı doldu")
-                    son = "dakikalık sınır (429)"
+                if r.status_code == 400 and "response_format" in body and "response_format" in payload:
+                    payload.pop("response_format")
                     continue
-                if r.status_code in (401, 402, 403):
-                    raise ModelYok(f"OpenRouter isteği reddetti (HTTP {r.status_code})")
-                if r.status_code == 404:
-                    son = ("uygun ücretsiz model yok (HTTP 404): openrouter.ai/settings/privacy sayfasında ücretsiz "
-                           "modellere izin ver")
-                    break
-                son = f"HTTP {r.status_code}: {body[:150]}"
+                if r.status_code == 429:
+                    if self.saglayici == "openrouter" and ("per-day" in body
+                                                           or r.headers.get("X-RateLimit-Remaining") == "0"):
+                        raise ModelYok("OpenRouter günlük ücretsiz istek sınırı doldu")
+                    son = "istek sınırı (429)"
+                    continue
+                if r.status_code == 401:
+                    raise ModelYok(f"{self.saglayici} anahtarı geçersiz (HTTP 401)")
+                if r.status_code == 402:
+                    raise ModelYok(f"{self.saglayici} hesabında kredi yok (HTTP 402)")
+                if r.status_code in (403, 404):
+                    son = (f"{models[0]}: erişim yok (HTTP {r.status_code}). OpenCode'da Settings > Privacy, "
+                           "OpenRouter'da openrouter.ai/settings/privacy ayarlarına bak")
+                    break  # sıradaki modeli dene
+                son = f"{models[0]}: HTTP {r.status_code}: {body[:150]}"
                 if r.status_code < 500:
                     break
         raise ModelYok(f"Model cevap vermedi: {son}")

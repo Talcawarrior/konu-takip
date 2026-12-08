@@ -48,12 +48,25 @@ Normal Gmail şifren çalışmaz; Google'ın verdiği 16 haneli "uygulama şifre
 
 Gmail dışı bir hesap için `SMTP_SUNUCU` ve `SMTP_PORT` secret'larını da ekle (Outlook: `smtp-mail.outlook.com`, `587`).
 
-### 2. OpenRouter anahtarı (önerilir)
+### 2. Yapay zekâ anahtarı (önerilir)
 
-Özetleri OpenRouter'ın ücretsiz modelleri yazar. openrouter.ai → Settings → Keys sayfasında anahtar oluştur ve
-`OPENROUTER_API_KEY` secret'ı olarak ekle. openrouter.ai/settings/privacy sayfasında ücretsiz modellere izin
-verilmiş olmalı. Günde konu başına bir istek yapılır; ücretsiz hesabın günlük sınırının çok altındadır.
-Anahtar yoksa e-posta yine gelir, ama özet yerine haber başlıkları listelenir.
+Özetleri bir yapay zekâ modeli yazar. İki seçenek var; ikisi de eklenirse OpenCode kullanılır.
+
+**OpenCode (önerilen):**
+1. opencode.ai/console adresinde oturum aç, **Billing** bölümünden kredi yükle (en düşük tutar yeter).
+2. **Account → Personal API keys → Add API key** ile anahtar oluştur (`oc_sk_...`).
+3. Anahtarı `OPENCODE_API_KEY` secret'ı olarak ekle.
+
+Varsayılan model GLM-5.3-Flash (1 milyon token için girdi 0,15 $, çıktı 0,50 $). Günde iki istek yapılır; aylık
+maliyet yaklaşık 0,5 $ civarındadır. Console'daki **Budgets** ile aylık üst sınır koyabilirsin. Modeli değiştirmek
+için Settings → Secrets and variables → Actions → **Variables** sekmesinde `OPENCODE_MODELLER` değişkeni oluştur
+(ör. `deepseek-v4.1-flash,glm-5.3`). OpenCode'un ücretsiz modelleri yalnızca OpenCode uygulamasının içinden
+çalıştığı için burada kullanılamaz.
+
+**OpenRouter (ücretsiz):** openrouter.ai → Settings → Keys sayfasında anahtar oluştur, `OPENROUTER_API_KEY`
+secret'ı olarak ekle. openrouter.ai/settings/privacy sayfasında ücretsiz modellere izin verilmiş olmalı.
+
+Hiçbir anahtar yoksa e-posta yine gelir, ama özet yerine haber başlıkları listelenir.
 
 ### 3. Patent ve faydalı model (isteğe bağlı)
 
@@ -100,7 +113,7 @@ Kopya oluşturulduktan sonra `state/` ve `arsiv/` klasörlerini silmek, yeni ki�
 
 ## Sınırlar
 
-- Özetler ücretsiz yapay zekâ modelleriyle yazılır; önemli bir karar vermeden önce bağlantıdaki asıl kaynağı oku.
+- Özetler yapay zekâ modelleriyle yazılır; önemli bir karar vermeden önce bağlantıdaki asıl kaynağı oku.
 - Bazı siteler zaman zaman RSS akışını kapatabilir; o site o gün atlanır, kayıtta uyarı görünür.
 - Gizli (private) depoda GitHub ayda 2000 ücretsiz dakika verir; bu iş günde 2–3 dakika kullanır. Açık (public)
   depoda sınır yoktur.
