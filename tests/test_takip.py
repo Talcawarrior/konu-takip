@@ -177,11 +177,14 @@ KS = [{"tur": "haber", "baslik": f"Haber {i}", "url": f"https://n.com/{i}", "kay
 def test_ozet_maps_ids_and_ignores_bad():
     m = FakeModel({"genel": "Genel", "onemli": [{"ids": [2, 3, 99], "baslik": "B", "ozet": "Ö", "kategori": "Pazar",
                                                  "onem": "4"}, {"ids": ["x"]}, "bozuk"],
-                   "diger": [3, 5, "7"]})
+                   "diger": [3, {"id": 5, "baslik": "Türkçe başlık"}, "7", {"id": 4}]})
     s = ozetle(m, {"ad": "K"}, KS, gecmis=["2026-12-01: Eski gelişme"])
     assert [k["url"] for k in s["onemli"][0]["kayitlar"]] == ["https://n.com/2", "https://n.com/3"]
     assert s["onemli"][0]["onem"] == 4 and len(s["onemli"]) == 1
-    assert [k["url"] for k in s["diger"]] == ["https://n.com/5"]
+    assert [k["url"] for k in s["diger"]] == ["https://n.com/5", "https://n.com/4"]
+    assert s["diger"][0]["baslik_tr"] == "Türkçe başlık" and "baslik_tr" not in s["diger"][1]
+    h = eposta.html_govde("B", [{"konu": "K", "sonuc": s}])
+    assert ">Türkçe başlık</a>" in h and 'title="Haber 5"' in h
     assert "Eski gelişme" in m.son and "<kayitlar>" in m.son
 
 

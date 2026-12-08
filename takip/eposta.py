@@ -24,11 +24,27 @@ def _e(t) -> str:
     return html.escape(str(t or ""), quote=True)
 
 
-def _link(k: dict) -> str:
+def _link(k: dict, tr: bool = False) -> str:
+    """tr=True: modelin yazdığı Türkçe başlık gösterilir, asıl başlık fareyle üzerine gelince görünür."""
+    metin = (k.get("baslik_tr") if tr else None) or k["baslik"]
     u = k["url"]
     if not u.startswith(("https://", "http://")):
-        return _e(k["baslik"])
-    return f'<a href="{_e(u)}" style="color:#1d4ed8;text-decoration:none">{_e(k["baslik"])}</a>'
+        return _e(metin)
+    return (f'<a href="{_e(u)}" title="{_e(k["baslik"])}" style="color:#1d4ed8;text-decoration:none">'
+            f'{_e(metin)}</a>')
+
+
+def _kaynak_link(k: dict) -> str:
+    """Önemli gelişmelerin altında: bağlantı metni kaynağın adı, asıl (yabancı dildeki) başlık fareyle görünür."""
+    ad = k.get("kaynak") or k["url"].split("/")[2] if k["url"].startswith("http") else k.get("kaynak") or "kaynak"
+    tur = TUR_TR.get(k.get("tur"), "") if k.get("tur") != "haber" else ""
+    ek = ", ".join(x for x in (tur, k.get("tarih") or "") if x)
+    if k["url"].startswith(("https://", "http://")):
+        a = (f'<a href="{_e(k["url"])}" title="{_e(k["baslik"])}" style="color:#1d4ed8;text-decoration:none">'
+             f'{_e(ad)}</a>')
+    else:
+        a = _e(ad)
+    return a + (f' <span style="color:#6b7280">({_e(ek)})</span>' if ek else "")
 
 
 def _kaynak(k: dict) -> str:
@@ -66,8 +82,8 @@ def html_govde(baslik: str, bolumler: list[dict], alt_not: str = "") -> str:
             H.append(f'<div style="font-weight:600;font-size:16px">{_e(g["baslik"])}</div>')
             if g.get("ozet"):
                 H.append(f'<div>{_e(g["ozet"])}</div>')
-            H.append('<div style="font-size:13px;margin-top:4px">' + "<br>".join(
-                f'{_link(k)} <span style="color:#6b7280">({_e(_kaynak(k))})</span>' for k in g["kayitlar"]) + "</div>")
+            H.append('<div style="font-size:13px;margin-top:4px">Kaynak: ' + " · ".join(
+                _kaynak_link(k) for k in g["kayitlar"]) + "</div>")
             H.append("</div>")
         diger = s.get("diger") or []
         if diger:
@@ -80,7 +96,7 @@ def html_govde(baslik: str, bolumler: list[dict], alt_not: str = "") -> str:
                 H.append(f'<h3 style="font-size:15px;margin:18px 0 6px">{ad}</h3><ul style="padding-left:18px;'
                          'margin:0">')
                 for k in ks:
-                    H.append(f'<li style="margin:3px 0;font-size:14px">{_link(k)} <span style="color:#6b7280">'
+                    H.append(f'<li style="margin:3px 0;font-size:14px">{_link(k, tr=True)} <span style="color:#6b7280">'
                              f'({_e(_kaynak(k))})</span></li>')
                 H.append("</ul>")
     if alt_not:
@@ -103,9 +119,10 @@ def metin_govde(baslik: str, bolumler: list[dict], alt_not: str = "") -> str:
             L += [s["not"]]
         for g in s.get("onemli") or []:
             L += ["", f"[{g['kategori']}] {g['baslik']}", g.get("ozet") or ""]
-            L += [f"  - {k['baslik']} ({_kaynak(k)}): {k['url']}" for k in g["kayitlar"]]
+            L += [f"  - {k.get('kaynak') or 'kaynak'} ({k.get('tarih') or ''}): {k['url']}" for k in g["kayitlar"]]
         if s.get("diger"):
-            L += ["", "Diğer:"] + [f"  - {k['baslik']} ({_kaynak(k)}): {k['url']}" for k in s["diger"]]
+            L += ["", "Diğer:"] + [f"  - {k.get('baslik_tr') or k['baslik']} ({_kaynak(k)}): {k['url']}"
+                                   for k in s["diger"]]
     if alt_not:
         L += ["", alt_not]
     return "\n".join(L)
