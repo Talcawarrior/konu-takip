@@ -390,3 +390,14 @@ def test_openrouter_model():
     assert s.posts[0][0] == "https://openrouter.ai/api/v1/chat/completions"
     assert "response_format" not in s.posts[1][2]
     assert not Model(sess=s, key="").var
+
+
+def test_json_in_reasoning_field_and_empty_content():
+    from takip.model import Model
+    bos = R(200, b"x", {"model": "m:free", "choices": [{"finish_reason": "length", "message": {"content": ""}}]})
+    dus = R(200, b"x", {"choices": [{"message": {"content": None, "reasoning": 'tamam {"c": 3}'}}]})
+    s = MSess([bos, dus])
+    m = Model(sess=s, key="k", bekle=lambda x: None)
+    m._zincir = ["a:free", "b:free"]
+    assert m.json_sor("s", "u") == {"c": 3}
+    assert s.posts[1][2]["model"] == "openrouter/free" and s.posts[0][2]["reasoning"] == {"effort": "low"}

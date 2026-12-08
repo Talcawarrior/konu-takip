@@ -87,7 +87,7 @@ class Model:
         zincir = self.zincir()
         return BASE + "/chat/completions", [zincir] + ([[ROUTER]] if ROUTER not in zincir else [])
 
-    def json_sor(self, sistem: str, kullanici: str, max_tokens: int = 8000) -> dict:
+    def json_sor(self, sistem: str, kullanici: str, max_tokens: int = 16000) -> dict:
         if not self.var:
             raise ModelYok("OPENROUTER_API_KEY tanımlı değil")
         url, denemeler = self._denemeler()
@@ -95,7 +95,9 @@ class Model:
         for models in denemeler:
             payload = {"model": models[0], "messages": [{"role": "system", "content": sistem},
                                                          {"role": "user", "content": kullanici}],
-                       "max_tokens": max_tokens, "response_format": {"type": "json_object"}}
+                       "max_tokens": max_tokens, "response_format": {"type": "json_object"},
+                       # düşünen modeller çıktı sınırını düşünmeye harcamasın
+                       "reasoning": {"effort": "low"}}
             if len(models) > 1:
                 payload["models"] = models
             for wait in (0, 10, 30):
@@ -110,11 +112,25 @@ class Model:
                 if r.status_code == 200:
                     try:
                         data = r.json()
-                        content = data["choices"][0]["message"]["content"]
-                        return extract_json(content)
-                    except (ValueError, KeyError, IndexError, TypeError) as e:
+                        ch = (data.get("choices") or [{}])[0]
+                        msg = ch.get("message") or {}
+                    except (ValueError, AttributeError) as e:
                         son = f"{models[0]}: cevap okunamadı ({type(e).__name__})"
                         break
+                    kullanilan = data.get("model") or models[0]
+                    for alan in ("content", "reasoning"):  # bazı modeller JSON'u düşünce alanına yazıyor
+                        try:
+                            sonuc = extract_json(msg.get(alan) or "")
+                            if isinstance(sonuc, dict):
+                                log.info("Model: %s", kullanilan)
+                                return sonuc
+                        except ValueError:
+                            continue
+                    icerik = str(msg.get("content") or "")
+                    son = (f"{kullanilan}: cevapta JSON yok (bitiş: {ch.get('finish_reason')}, "
+                           f"{len(icerik)} karakter, başı: {icerik[:120]!r})")
+                    log.warning(son)
+                    break
                 body = r.text[:300]
                 if r.status_code == 400 and "response_format" in body and "response_format" in payload:
                     payload.pop("response_format")

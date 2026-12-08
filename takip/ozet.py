@@ -12,7 +12,7 @@ from .model import Model, ModelYok
 
 log = logging.getLogger(__name__)
 KATEGORI = ["Teknoloji", "Üretim", "Pazar", "Politika", "Türkiye", "Mevzuat", "Araştırma", "Patent", "Diğer"]
-EN_FAZLA_GIRDI = 150
+EN_FAZLA_GIRDI = 100
 
 SISTEM = """Sen bir teknoloji ve enerji analistisin. Sana bir konu ve o konuda son günlerde toplanmış haber, bilimsel makale,
 patent, faydalı model ve resmî mevzuat (kanun, yönetmelik, karar, AB/ABD/Almanya düzenlemeleri) listesi verilecek. Görevin, Türkçe konuşan bir okur için önemli gelişmeleri seçip özetlemek.
@@ -30,7 +30,7 @@ Kurallar:
   olanları (ör. pil/enerji depolama kuralı, lisanssız üretim, şebeke bağlantısı, güneş teşviki) "onemli"ye al,
   kategori "Mevzuat"; özette ne değiştiğini ve kimi etkilediğini yaz. İlgisiz olanları hiçbir listeye koyma.
 - Uydurma bilgi ekleme; yalnızca kayıtlarda yazanı kullan. Sayı, şirket ve ülke adlarını koru.
-- Yalnızca JSON döndür:
+- Düşünme kısmını kısa tut. Yalnızca JSON döndür, JSON dışında hiçbir şey yazma:
 {"genel": "bu dönemin genel tablosu, 2-4 cümle",
  "onemli": [{"ids": [1, 4], "baslik": "kısa Türkçe başlık", "ozet": "1-3 cümle Türkçe özet",
              "kategori": "Teknoloji|Üretim|Pazar|Politika|Türkiye|Mevzuat|Araştırma|Patent|Diğer", "onem": 1-5}],
