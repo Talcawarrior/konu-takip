@@ -66,7 +66,8 @@ Bu anahtarlar yoksa patent araması atlanır, geri kalanı çalışır.
 ### 4. İlk çalıştırma
 
 **Actions → "Konu takip" → Run workflow**. Birkaç dakika içinde e-posta gelir. Bundan sonra her sabah 06:41
-civarında (Türkiye saati) kendiliğinden gelir. Gelen kutunda yoksa Spam klasörüne bak ve "Spam değil" de.
+civarında (Türkiye saati) kendiliğinden gelir. GitHub zamanlanmış çalışmaları bazen geciktirir ya da atlar; bu
+yüzden 08:17 ve 10:53'te iki yedek çalışma vardır, o gün e-posta zaten gittiyse hiçbir şey yapmadan biter. Gelen kutunda yoksa Spam klasörüne bak ve "Spam değil" de.
 
 ## Konuları değiştirmek
 

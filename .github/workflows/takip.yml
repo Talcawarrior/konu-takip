@@ -2,7 +2,11 @@ name: Konu takip
 
 on:
   schedule:
-    - cron: "41 3 * * *"   # 03:41 UTC = 06:41 Türkiye; e-posta sabah gelir
+    # GitHub zamanlanmış çalışmaları bazen geciktirir ya da hiç başlatmaz. Asıl saat 03:41 UTC (06:41 Türkiye);
+    # diğer ikisi yedek: o gün e-posta zaten gittiyse hemen durur.
+    - cron: "41 3 * * *"
+    - cron: "17 5 * * *"
+    - cron: "53 7 * * *"
   workflow_dispatch:
     inputs:
       simdi:
@@ -31,10 +35,21 @@ jobs:
           python-version: "3.13"
           cache: pip
 
+      - name: Bugün zaten gönderildi mi
+        id: kontrol
+        run: |
+          git pull -q --ff-only 2>/dev/null || true
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "arsiv/$(date -u +%F).md" ]; then
+            echo "Bugünün e-postası zaten gönderilmiş; yedek çalışma atlanıyor."
+            echo "atla=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Bağımlılıklar
+        if: steps.kontrol.outputs.atla != 'true'
         run: pip install -r requirements.txt
 
       - name: Topla, özetle, e-postayla gönder
+        if: steps.kontrol.outputs.atla != 'true'
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           SMTP_KULLANICI: ${{ secrets.SMTP_KULLANICI }}
@@ -60,7 +75,7 @@ jobs:
           fi
 
       - name: Durumu depoya kaydet
-        if: always()
+        if: always() && steps.kontrol.outputs.atla != 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
