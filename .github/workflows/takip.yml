@@ -30,19 +30,23 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.13"
-          cache: pip
-
       - name: Bugün zaten gönderildi mi
         id: kontrol
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          git pull -q --ff-only 2>/dev/null || true
+          # Yedek saatte başlayan çalışma, o gün gönderilen e-postanın kaydını görebilsin
+          git pull -q --ff-only "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "${GITHUB_REF_NAME}" || true
           if [ "${{ github.event_name }}" = "schedule" ] && [ -f "arsiv/$(date -u +%F).md" ]; then
             echo "Bugünün e-postası zaten gönderilmiş; yedek çalışma atlanıyor."
             echo "atla=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - uses: actions/setup-python@v7
+        if: steps.kontrol.outputs.atla != 'true'
+        with:
+          python-version: "3.13"
+          cache: pip
 
       - name: Bağımlılıklar
         if: steps.kontrol.outputs.atla != 'true'
