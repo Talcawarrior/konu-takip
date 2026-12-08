@@ -149,7 +149,7 @@ def calistir(argv: list[str] | None = None, kok: Path = KOK, sess=None, model: M
     baslik = f"{siklik} gelişmeler: " + ", ".join(k["ad"] for k in ayar["konular"]) + f" ({gun})"
     alt = ("Bu e-posta otomatik hazırlandı. Özetler yapay zekâ modelleriyle yazıldı; önemli bir karar vermeden önce "
            "bağlantıdaki asıl kaynağı oku. Konuları değiştirmek için depodaki konular.yaml dosyasını düzenle. "
-           f"Model: {model.saglayici or 'yok'}, {model.istek} istek.")
+           f"Model: {getattr(model, 'saglayici', '') or 'yok'}, {model.istek} istek.")
     h, m = eposta.html_govde(baslik, bolumler, alt), eposta.metin_govde(baslik, bolumler, alt)
     arsiv = kok / "arsiv"
     arsiv.mkdir(exist_ok=True)
