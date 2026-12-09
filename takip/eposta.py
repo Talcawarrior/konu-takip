@@ -8,6 +8,7 @@ from __future__ import annotations
 import html
 import logging
 import os
+import re
 import smtplib
 import ssl
 from email.message import EmailMessage
@@ -133,8 +134,21 @@ def _tek_satir(t: str) -> str:
     return " ".join(str(t or "").replace("\ufeff", "").replace("\u200b", "").split())
 
 
+_ADRES = re.compile(r"[\w.+'-]+@[\w-]+(?:\.[\w-]+)+")
+
+
+def _adres(t: str) -> str:
+    """SMTP_KULLANICI'ya adresle birlikte başka bir şey (ad, şifre, ikinci satır) yapıştırıldıysa yalnızca adresi alır."""
+    ham = _tek_satir(t)
+    bulunan = _ADRES.findall(ham)
+    if bulunan and bulunan[0] != ham:
+        log.warning("SMTP_KULLANICI secret'ında adresten başka metin var (%d parça); yalnızca adres kullanılıyor. "
+                    "Secret'ı yalnızca e-posta adresi olacak şekilde düzeltmen iyi olur.", len(ham.split()))
+    return bulunan[0] if bulunan else ham
+
+
 def ayarlar() -> dict:
-    kul = _tek_satir(os.environ.get("SMTP_KULLANICI", ""))
+    kul = _adres(os.environ.get("SMTP_KULLANICI", ""))
     ham = os.environ.get("ALICILAR", "")
     for ayrac in (";", "\r", "\n", " ", "\t"):
         ham = ham.replace(ayrac, ",")

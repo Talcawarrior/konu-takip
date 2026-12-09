@@ -426,3 +426,11 @@ def test_secretlardaki_satir_sonlari_basligi_bozmaz(monkeypatch):
 
     eposta.gonder("Günlük  gelişmeler\n(2026-12-09)", "<p>x</p>", "x", a, smtp_sinifi=F)
     assert giden[0]["Subject"] == "Günlük gelişmeler (2026-12-09)"
+
+
+def test_smtp_kullanicida_fazladan_satir(monkeypatch):
+    from takip import eposta
+    monkeypatch.setenv("SMTP_KULLANICI", "Fatih\nfatih.d@gmail.com\nabcd efgh ijkl mnop")
+    monkeypatch.delenv("ALICILAR", raising=False)
+    a = eposta.ayarlar()
+    assert a["kullanici"] == "fatih.d@gmail.com" and a["alicilar"] == ["fatih.d@gmail.com"]
