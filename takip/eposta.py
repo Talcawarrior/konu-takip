@@ -128,12 +128,20 @@ def metin_govde(baslik: str, bolumler: list[dict], alt_not: str = "") -> str:
     return "\n".join(L)
 
 
+def _tek_satir(t: str) -> str:
+    """Secret'lara kopyalarken araya giren satır sonu, sekme ve görünmez boşlukları temizler."""
+    return " ".join(str(t or "").replace("\ufeff", "").replace("\u200b", "").split())
+
+
 def ayarlar() -> dict:
-    kul = os.environ.get("SMTP_KULLANICI", "").strip()
-    alicilar = [a.strip() for a in os.environ.get("ALICILAR", "").replace(";", ",").split(",") if a.strip()]
+    kul = _tek_satir(os.environ.get("SMTP_KULLANICI", ""))
+    ham = os.environ.get("ALICILAR", "")
+    for ayrac in (";", "\r", "\n", " ", "\t"):
+        ham = ham.replace(ayrac, ",")
+    alicilar = [_tek_satir(a) for a in ham.split(",") if _tek_satir(a)]
     return {"sunucu": os.environ.get("SMTP_SUNUCU", "").strip() or "smtp.gmail.com",
             "port": int(os.environ.get("SMTP_PORT", "").strip() or 465),
-            "kullanici": kul, "sifre": os.environ.get("SMTP_SIFRE", "").replace(" ", "").strip(),
+            "kullanici": kul, "sifre": "".join(os.environ.get("SMTP_SIFRE", "").split()),
             "alicilar": alicilar or ([kul] if kul else [])}
 
 
@@ -142,11 +150,14 @@ def gonder(konu: str, html_: str, metin: str, a: dict | None = None, smtp_sinifi
     if not (a["kullanici"] and a["sifre"]):
         raise RuntimeError("SMTP_KULLANICI ve SMTP_SIFRE secret'ları eklenmemiş")
     m = EmailMessage()
-    m["Subject"] = konu
-    m["From"] = a["kullanici"]
-    m["To"] = ", ".join(a["alicilar"])
-    m["Date"] = formatdate(localtime=False)
-    m["Message-ID"] = make_msgid(domain="konu-takip")
+    basliklar = {"Subject": _tek_satir(konu), "From": _tek_satir(a["kullanici"]),
+                 "To": ", ".join(_tek_satir(x) for x in a["alicilar"]),
+                 "Date": formatdate(localtime=False), "Message-ID": make_msgid(domain="konu-takip")}
+    for ad, deger in basliklar.items():
+        try:
+            m[ad] = deger
+        except ValueError as e:  # hangi başlığın bozuk olduğunu, değeri göstermeden yaz
+            raise ValueError(f"{ad} başlığı geçersiz ({len(deger)} karakter, {len(deger.splitlines())} satır): {e}")
     m.set_content(metin)
     m.add_alternative(html_, subtype="html")
     ctx = ssl.create_default_context()

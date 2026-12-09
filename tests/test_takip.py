@@ -404,3 +404,25 @@ def test_json_in_reasoning_field_and_empty_content():
     m._zincir = ["a:free", "b:free"]
     assert m.json_sor("s", "u") == {"c": 3}
     assert s.posts[1][2]["model"] == "openrouter/free" and s.posts[0][2]["reasoning"] == {"effort": "low"}
+
+
+def test_secretlardaki_satir_sonlari_basligi_bozmaz(monkeypatch):
+    from takip import eposta
+    monkeypatch.setenv("SMTP_KULLANICI", " ben@gmail.com\r\n")
+    monkeypatch.setenv("SMTP_SIFRE", "abcd efgh\nijkl mnop")
+    monkeypatch.setenv("ALICILAR", "x@a.com\ny@b.com; z@c.com")
+    a = eposta.ayarlar()
+    assert a["kullanici"] == "ben@gmail.com" and a["sifre"] == "abcdefghijklmnop"
+    assert a["alicilar"] == ["x@a.com", "y@b.com", "z@c.com"]
+    giden = []
+
+    class F:
+        def __init__(self, *a, **k): pass
+        def __enter__(self): return self
+        def __exit__(self, *a): pass
+        def starttls(self, **k): pass
+        def login(self, *a): pass
+        def send_message(self, m): giden.append(m)
+
+    eposta.gonder("Günlük  gelişmeler\n(2026-12-09)", "<p>x</p>", "x", a, smtp_sinifi=F)
+    assert giden[0]["Subject"] == "Günlük gelişmeler (2026-12-09)"
