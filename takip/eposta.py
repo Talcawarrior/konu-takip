@@ -163,13 +163,23 @@ def gonder(konu: str, html_: str, metin: str, a: dict | None = None, smtp_sinifi
     ctx = ssl.create_default_context()
     if smtp_sinifi is None:
         smtp_sinifi = smtplib.SMTP_SSL if a["port"] == 465 else smtplib.SMTP
-    if smtp_sinifi is smtplib.SMTP_SSL:
-        conn = smtp_sinifi(a["sunucu"], a["port"], context=ctx, timeout=60)
-    else:
-        conn = smtp_sinifi(a["sunucu"], a["port"], timeout=60)
-        if a["port"] != 465:
-            conn.starttls(context=ctx)
-    with conn:
-        conn.login(a["kullanici"], a["sifre"])
-        conn.send_message(m)
+    kul = a["kullanici"]
+    log.info("SMTP: %s:%s, kullanıcı ...@%s, şifre %d karakter", a["sunucu"], a["port"],
+             kul.split("@")[-1] if "@" in kul else "(@ yok)", len(a["sifre"]))
+    asama = "bağlanma"
+    try:
+        if smtp_sinifi is smtplib.SMTP_SSL:
+            conn = smtp_sinifi(a["sunucu"], a["port"], context=ctx, timeout=60)
+        else:
+            conn = smtp_sinifi(a["sunucu"], a["port"], timeout=60)
+            if a["port"] != 465:
+                asama = "STARTTLS"
+                conn.starttls(context=ctx)
+        with conn:
+            asama = "giriş (kullanıcı adı/uygulama şifresi)"
+            conn.login(a["kullanici"], a["sifre"])
+            asama = "gönderim"
+            conn.send_message(m)
+    except Exception as e:
+        raise RuntimeError(f"{asama} aşamasında: {type(e).__name__}: {e}") from e
     log.info("E-posta gönderildi (%d alıcı)", len(a["alicilar"]))
