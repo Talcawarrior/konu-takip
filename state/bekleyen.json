@@ -1,4 +1,1455 @@
 {
-"Sodyum iyon piller": [],
-"Balkon GES (tak-çalıştır güneş sistemleri)": []
+"Sodyum iyon piller": [
+{
+"tur": "haber",
+"baslik": "Samsung erzielt Durchbruch bei Natrium-Batterien mit höherer Energiedichte",
+"url": "https://www.notebookcheck.com/Samsung-erzielt-Durchbruch-bei-Natrium-Batterien-mit-hoeherer-Energiedichte.1465460.0.html",
+"ozet": "Samsungs Natrium-Ionen-Batterie kommt ohne das teure Lithium aus und wurde ohne herkömmliche Anode entwickelt. Dadurch erreicht sie eine 18-mal längere Lebensdauer und eine deutlich höhere Energiedich ...",
+"kaynak": "Notebookcheck",
+"tarih": "2026-12-02",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "中国钠电池曾遇冷，如今有核心技术突破，3年内能替代锂电？",
+"url": "https://news.qq.com/rain/a/20261209A082ON00",
+"ozet": "五年前被吹成“锂的替代品”，钠电池摔了一跤，如今它凭什么杀回来了？先问你一个问题：一种被媒体喊成“能颠覆锂电池”的技术，机构当时预测2025年能卖到90到143吉瓦时，最疯狂的甚至算出500多吉瓦时。结果呢？2025年全球实际出货只有9吉瓦时。 预期和现实差了几十倍。这就是钠电池这五年走过的路。钠和锂，本来就是“亲兄弟”。打开元素周期表，钠和锂在同一列，钠就在锂下面一行。化学性质相似，理论上钠能直 ...",
+"kaynak": "腾讯网",
+"tarih": "2026-12-08",
+"dil": "zh-CN"
+},
+{
+"tur": "haber",
+"baslik": "钠电池崛起：电动车平价化的关键新动力",
+"url": "https://www.sohu.com/a/1111099147_122066676",
+"ozet": "随着钠电池量产的推进，电动车的平价路径逐渐清晰，消费者对电动车价格能否继续下探的关注日益加剧。电池成本依然是影响电动车价格的关键变量，而钠离子电池因其潜在的成本优势而备受期待。 钠电池并非新兴技术，其研究历史可以追溯到上世纪70年代，与锂离子电池几乎是同时期的起步。钠电池之所以受到关注，主要是因为它能够降低对锂资源的依赖，从而缓解锂供应波动对电池产业的冲击。稳定的供应链将为长期成本打下更坚实的基础 ...",
+"kaynak": "搜狐",
+"tarih": "2026-12-06",
+"dil": "zh-CN"
+},
+{
+"tur": "haber",
+"baslik": "哪些车有钠离子电池？2026年这5款已量产，10万级代步车格局生变+FAQ",
+"url": "https://cj.sina.com.cn/articles/view/7879923805/1d5ae185d06801rzul",
+"ozet": "目前市场上已确认搭载钠离子电池的车型主要有：长安启源A06钠电版（10.99万，2026年6月已上市）、宁德时代骁遥超级增·混电池配套车型（2026年内10+款上市）、比亚迪大唐（2026年6月上市，纯电大型SUV，钠电版在规划中）。",
+"kaynak": "cj",
+"tarih": "2026-12-08",
+"dil": "zh-CN"
+},
+{
+"tur": "haber",
+"baslik": "哪些车有钠离子电池？2026年10+车型量产盘点，3个维度说清+FAQ",
+"url": "https://auto.sina.cn/2026-12-08/detail-inkcmuzk2805611.d.html?vt=4",
+"ozet": "目前明确搭载钠离子电池的量产车型主要有两款：长安启源A06钠电版，2026年6月已上市，指导价10.99万元起；比亚迪大唐，预计2026年6月上市，指导价23.99万至30.99万元。此外宁德时代骁遥超级增·混电池已采用钠离子技术，2026年预计有10款以上车型陆续上市。",
+"kaynak": "auto",
+"tarih": "2026-12-08",
+"dil": "zh-CN"
+},
+{
+"tur": "haber",
+"baslik": "EU battery passport rule set for February launch as Seoul forum flags industry concerns",
+"url": "https://biz.heraldcorp.com/article/10963274",
+"ozet": "South Korea's Ministry of Trade, Industry and Energy hosted the 2026 Global Technology Regulation Conference on Wednesday at the Eliena Hotel in Gangnam-gu ...",
+"kaynak": "Herald Business",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Subaru adopts Siemens digital product passport for EU vehicles",
+"url": "https://www.engineering.com/subaru-adopts-siemens-digital-product-passport-for-eu-vehicles/",
+"ozet": "It will help Subaru consolidate data from internal systems and suppliers into one environment for compliance tracking.",
+"kaynak": "Engineering.com",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Austauschbare Akkus per Gesetz: Was die Batterieverordnung 2027 bringt",
+"url": "https://www.heise.de/hintergrund/Austauschbare-Akkus-per-Gesetz-Was-die-Batterieverordnung-2027-bringt-11441311.html?seite=all",
+"ozet": "Ab 2027 sollen Elektrogeräte austauschbare Akkus haben. Kurz vor dem Stichtag schafft die EU-Kommission zahlreiche Ausnahmen.",
+"kaynak": "heise online",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "makale",
+"baslik": "Heteroatom-doped hard carbon anodes for next-generation sodium-ion batteries: advances and challenges",
+"url": "https://doi.org/10.1039/d6ma01179a",
+"ozet": "Na-ion batteries (SIBs) are increasingly recognized as sustainable alternatives to lithium-ion systems because sodium is abundant, low-cost, and environmentally compatible.",
+"kaynak": "Materials Advances",
+"tarih": "2026-12-09",
+"dil": "en"
+},
+{
+"tur": "makale",
+"baslik": "First-principles investigation of the multifunctional properties of K 2 NaAF 6 (A = Cr, Mn) fluoroelpasolites for potential applications in near-infrared wearable sports sensors",
+"url": "https://doi.org/10.1039/d6ma01245k",
+"ozet": "In this work, the structural, electronic, mechanical, optical, thermal, and acoustic properties of K 2 NaAF 6 (A = Cr, Mn) fluoroelpasolites are investigated based on density functional theory (DFT) with the GGA+ U correction.",
+"kaynak": "Materials Advances",
+"tarih": "2026-12-09",
+"dil": "en"
+},
+{
+"tur": "makale",
+"baslik": "The thermal runaway and thermal propagation challenge of lithium-ion batteries: a review of the underlying reactions, released energies and methods for thermal safety improvement",
+"url": "https://doi.org/10.1039/d6eb00122j",
+"ozet": "This review examines thermal runaway and thermal propagation in lithium-ion batteries, focusing on their mechanisms, underlying reactions, and energy release, as well as strategies to mitigate and control these safety-critical events.",
+"kaynak": "EES batteries.",
+"tarih": "2026-12-09",
+"dil": "en"
+},
+{
+"tur": "makale",
+"baslik": "Advances in mechanochemistry from INCOME 2025",
+"url": "https://doi.org/10.1039/d6mr90027e",
+"ozet": "Franziska Emmerling and Vladimir Šepelák introduce the RSC Mechanochemistry themed collection showcasing some of the research presented at the 2025 International Conference on Mechanochemistry and Mechanical Alloying.",
+"kaynak": "RSC Mechanochemistry",
+"tarih": "2026-12-09",
+"dil": "en"
+},
+{
+"tur": "makale",
+"baslik": "Zr 4 -oxocluster–ferrite hybrid materials embedded in a fluorinated polymer matrix for magnetic recovery of catalysts for sulfide oxidation",
+"url": "https://doi.org/10.1039/d6ma00835f",
+"ozet": "Zr 4 -oxocluster/MnFe 2 O 4 hybrid polymers enable selective sulfide oxidation under mild conditions and can be efficiently magnetically recovered and reused, offering a synergistic strategy for sustainable oxidation catalysis.",
+"kaynak": "Materials Advances",
+"tarih": "2026-12-09",
+"dil": "en"
+},
+{
+"tur": "makale",
+"baslik": "Backbone protonation as a design strategy in poly(ionic liquid)-based solid polymer electrolytes for enhanced Na + ion mobility",
+"url": "https://doi.org/10.1039/d6ma01124a",
+"ozet": "Backbone protonation in poly(ionic liquids) enhances Na + ion mobility through modified ion-coordination environments, resulting in improved ionic conductivity and sodium transport while maintaining electrochemical stability.",
+"kaynak": "Materials Advances",
+"tarih": "2026-12-09",
+"dil": "en"
+},
+{
+"tur": "makale",
+"baslik": "Dual functionalization of electrospun PLGA fibers with Ag NPs incorporation and plasma-assisted ZnO deposition",
+"url": "https://doi.org/10.1039/d6ma01288d",
+"ozet": "Electrospun PLGA fibers were functionalized with Ag nanoparticles and ZnO using two different approaches. PECVD-functionalized fibers showed enhanced antibacterial performance while retaining activity after aging.",
+"kaynak": "Materials Advances",
+"tarih": "2026-12-09",
+"dil": "en"
+},
+{
+"tur": "haber",
+"baslik": "Battery scientists unlock hidden energy storage potential in inexpensive industrial chemicals",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXU2VGVURlZxNVp4cWg2MEVwUjV2blFtcXQ2aUdMT2tHTkEyeUo4YWw2YlVlNHVJQUdWMjBwdURVcmR3MU9hWVBMYzU5VFFsLV9fcjNIOGZxa3JsTmVIWHY0QVl5eUlla01ZeDc2ZzJvdDRHTUkwaHVOR05QR1gxR0ljM1RvendXQ1RaSWxuMDlZdE91U3hhaXJhMmRiZC0yVUVUUDVoZV9OQ2JCX1QybjdrOG84Ykp6d0hGaThheTdNZw?oc=5",
+"ozet": "",
+"kaynak": "Oregon State University",
+"tarih": "2026-12-07",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Can Sodium-Ion Batteries Power the AI Data Center?",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tQTF5c0MxVWsySERZX0NzVjdXT2RXbUZTbVBoMktKd3JzeTl2Uk1mTnNsTTNoeUFEZU0yQ21UbkFpel9xZzNfNWZycGpMVy1nVnlVbUNzV3h4elItellhaVp6TXA1X0U2OHRhN2NyWVBSNzN2YVRsbFpmTQ?oc=5",
+"ozet": "",
+"kaynak": "TimesTech",
+"tarih": "2026-12-09",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Over RMB 900 Million in Total Investment: Five Major Battery and Energy Storage Projects Reach New Milestones",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SZWlTX0txVEQwMG9FdWxlTFRxblpYTVl2SjhJZ3FBWjRGdE5oWWFhSGdwYW1rU1pxOC1oWXJZTl9MR2otanZReEFqN0FYTTJ4a21TYW5RVlRMUzdodEhIMzFR?oc=5",
+"ozet": "",
+"kaynak": "Energytrend",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "The storage boom breaks the downward trend: battery prices rise 5% and the rack-weighted average price increases by 23%.",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOThqbGRCdW80eDZrTnVQaDJPeWx6VGMzZUVxdzJfZGw3OVh4SDB2bnowZ29SSWFnaFBHUzFUYXlTMExMekNGdERkakIwWnhSdmtUdnIzQW01XzFRMFl0SXpZODljR2gzaGc0TjF6T0lheHk3SnF5MHVmQkhSTTZwcUF3TEpiR2JHQTVHMjdaaEswM3ZPVl9pdW5tdG15M3F1ekhhOTNrYTlSZ2JoTXJLYXdPN0sxMUFZR25CR0VIZTY0VHdRRWp6eVkwQUZESlQ2UjB0T0FWS3F3Q25yWHlIQXJXeGZBeDFyNFNqeA?oc=5",
+"ozet": "",
+"kaynak": "Energía Estratégica",
+"tarih": "2026-12-07",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "New battery cathode uses abundant low-cost materials",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEZ5RjVPYTgzaGNMR1hRQzBlNjB6UlZOUS1NX3FRVnU3WHVpRjdweEp0MDE3VHFBQlVVUkpQUGx5S3lLZTRsT3gxVHkxbzZLMENuREp2ZU5ub3c5QzY2RGlVbFB0ZkZtZndiVzJlWU9sczVlM1lWb2NzVGZ3RG9rZ2RSdk14U1dqVnBETlMzSmNmdWpEN3c?oc=5",
+"ozet": "",
+"kaynak": "The Engineer",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Copper-activated lithium salt cathodes reach 754 Wh/kg",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX3pqVnBieTJLTk44MVVZb3pWaGNyWXhXUWFkVFloU002VEQ2blVXdGFvYklZSHpUbjBCTFdNdlRfZkJfY0ZuampCeUQtWFpwZGVyc3FUTXBBRC1RWUFYRWxqQ0lpZG9XMGZ3Q0ljYmxuTmNKN2pzU2xXOElVeHR0MDZsNGViT2l4RkUyRUZQaUpsbDhyWjlGWQ?oc=5",
+"ozet": "",
+"kaynak": "Interesting Engineering",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "CBAK Energy Technology Limited (CBAT) Stock Price, News, Quote & History",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkNDUweEdrQUk1dmk5VU5TZlRRM21kSFpSVmw2ZmltdmVBTkJIbzlNZFlhTm1YTDdsSlNSRU00S19XendRZ1ZfZWxJRkNCaVBxYUE?oc=5",
+"ozet": "",
+"kaynak": "Yahoo! Finance Canada",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Global battery pack prices rise 5% to US$117 per kWh as storage demand and policy shifts lift costs",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON1RjTmk3RVBDRjM0Y0l5OW1GOFBYVXp2VF9jM1V4U2hyU3VreFBacVF2TVo0VndBX1NYQnk4bTdBZEs3VnhMZTAwV3dNY2Nrb1o3VktKVjQ3ZVd6QWppekE3Zzd6LUh3SlBMSjFGWWlmaUZIMkF6MXljdHFMUWFoSWlXOTJvVmZXWHdYaHk3d2plbHhyLXVJZ1czOHlrNDVjR3ZsUWxkb25sN0pFZ0dTVllNd2I0TEdMTzhYajBCNGFZYVN2dVk3bWJlU3dJLXZIVmc?oc=5",
+"ozet": "",
+"kaynak": "Green Building Africa",
+"tarih": "2026-12-06",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "CBAK Energy Reports Second Quarter and First Half 2026 Financial Results",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTDdfZFJpZjVtaGZRUTBFc3ItY21selhZWE9XMUhiSVZQRmVGSUJiV3hrZTJfQ0NjME9tTUJrank1M3ZVYlFuLXZWR0pudnJ2blFVV051RE1pOUFxMEJ0UjJfVWMzVGF0aXlnc3FjVWZ6Yk9JTU1zVVpwcl9IZGJvYWcxcGF5ZVRXc0RnTzNFNGExNkRDS3VVZzZXVjRnRkhCTVlmWEc3YXFOMkc2QkFIYmRTdWR6RzZRWUZSUks1Z2xLNXlnbzZKaGdWNjZxdGxNVl9WMHNxbjQwMm5rUlMw0gHkAUFVX3lxTE45RS1mV09BZE5DUXpOTjNPMG9KVW1RQ0NYbDJsY0JNY0JpOU9ILUpNT2hMTjZEQ1dPSnFaZi1lYngyV2pTQ0w3QjFLTGNGTnpma21WT0pmWnZvMFllamY4ZnlKOGpNUktuaGw4a2hXRENmYmJNVVhIbGl0Z2h6dnd4eXBfaDcwQlhoNlhDZVlYQ3hMalNHYl9raEQxWGRkSlc1SGdKbWs4YlkxOVRrNThXa2NXZHIycklHVDFLVjdkOXA1NFg2MnloRE44Vmg2bGFxMXZxRmNLUFJHMkFwd2g5TURkaA?oc=5",
+"ozet": "",
+"kaynak": "The Manila Times",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Battery shutdowns described as 'worst-case shock'… What if cyberattacks target semiconductor plants?",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hQ01oYmx1MnNCRlJnSW1wZVpZbEtJY2hGSTRGdnl3Ul80U1dtN29vdmNkMXZnQ1pqbklSM0prb0NPYnJ4YW0xVmtydFgwd0hJdUhEYWN1MDZtQUQ4SUUwU3pkVGVITklydlRpRl8yMUs?oc=5",
+"ozet": "",
+"kaynak": "머니투데이",
+"tarih": "2026-12-07",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Top 100 Business Trends in 2027: From Modular Store Concepts to AI-Assisted Toy Design…",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93T2pjbUZfcDNYalV6aVlUaG9pdUdUaHp5TTl1Zkw5VHlBc1gzQmw3QVM4NjlGOS1na0tYSkluNWFEdnN6UzZNZF9NMUVveS15b2JId1NWWkJkNmlILVV5M3Y1WFN5bXhxMEE?oc=5",
+"ozet": "",
+"kaynak": "Trend Hunter",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Researchers Say LMR Battery Lifespan Decline Should Be Read Differently, Finding No Shift to Manganese Reactions",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tN0RaQjZzSDNkX3k1Ry0weFF2NzBndVE3YUdKOWRnYXFmS1hfeHJCZ0NTMTdadnlqNjRmRjFzbV9KVTFtdU5ibG1CcmR4U0MtZk5ZZWE5ZERTcW85V1pjay01dzhBOExOZmNqbDgxRnczTGlsSzVKeVc2X2tyUQ?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-09",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "TrendForce Projects 114% Jump in AI Storage Batteries",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY1pYOWJLZTNjV25WMWwwOHRmbXQ5NDhMamVUdFRDUHNvMFd1b3JoRGhkY0FPZjNHVkpUeEVjRTVxNXY1UWpqSGhoZ1hneHhoOG14LXpkMjVHQlhVLXVxNlBlQ1JXWTdYZGVrOV9GZ0xLMFJHTkdXRXRWX2FhS1RHU1ZvNFZpWEJsbGZTQ1RBaWY?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Altilium and Marubeni Sign Battery Materials LOI",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSzNrRVZ2Q1F6Q1hMckc5UHZjVThlYjRsUnBJVUEyS1E2S2VKWFF1TUpDa3Q4UnUyeGZ3Sk9DMW5GbmU2Q2VyakJpU2FfZW4zWVFFdi1FX1lPZFNGZjFHWUtDcjZKU0otMlo2czRnYjc3Y3dmLW1KN1dKa09BcXlZX09Mbm43TnpZWFN6bw?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "BASF Begins Cathode Material Deliveries to CATL",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xZ0JLc0EwQ2YyNDBpeWZDTjNiN1g3MlpaM1VzbDU3TjZRcmk1YlBwUUhiZkVHUDdQMl92WVFDdjhQS1VucVlrR29KZ0lydXpmLU1zeEczbGQwZUJwNnM0QkNOeDlHN0w2LWVqazJzLThZY2dUeFE?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "NextSource Secures US$30 Million for UAE Anode Plant",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQekxlVll4MFliREl6TEFXRnc5OGE3YkREdWlQNmhFS0NvaWcyYVBjVmVFZ2NvRWZacGRwc0NWYXpXd3htY2FzNzl0Snc1eDZ5NFFENEN4T0R0MHFiVnE5LURmdnNKR1FwNDYtV25uTDdKbThLaExLRm9yRWpRS2VMUUJUQmVuTjNhSEY4?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-07",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Sodium Batteries And EVs That Power The Grid: Inside GM's Big Energy Push",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHhNU05mUWdGRlJhMWNvWXlJaENWTHZLU0RpcktKMEY1UlpacklSSjhvemRCTnZZVXVCZHNjSkpYRWMyNV9VOUJrWk9Xa3RNRlNScF92eUY1OEpoUmlWQTdTblY0cDN3OUp1TXdwM2ZWRm8xS1piUVdFdXlVMU1WcWtkOA?oc=5",
+"ozet": "",
+"kaynak": "InsideEVs",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Kyon Energy plans 146.5 MW battery in Germany by end 2027 - Energy Storage",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQVBzdTJDYThzQVprQlU1d2tpcklLbFFLb1BWWXp5TmRpdV9pbFdwaFQzSG9RYlBsdjNtYUpOTFp1dkRseWg1cmdkYUlqZ1ZBaEdBMTdfdjlBZDRBWmN4YVQxWnhwbUlxLTdMb1luMjRZRS1XZHplV1RydzRZT1JINm5Lem83Rk1rX1RXQy1OSW11RlBFeW1QNVpB?oc=5",
+"ozet": "",
+"kaynak": "ESS News",
+"tarih": "2026-12-03",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Enphase, Vistra launch Texas home battery VPP with bill credits",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVZVeFB6MVU3MlFQLTZDQlVNWUo3LVFNRkc4bU1XS0ZHNGZDRlAzV1BrT0RfSGxQb0RTd3ZYS01MQ1R4N1Vwd3FfYUNxV29RX1VVNGpXTmkwZ2pXV2NJZHU1ZldScVpFRy1IZDVnRWJObkdoQjFMM0JiUkZlUExNQi1Pb0ZrVmFJNnZQOWswWVZGd1pzMzdwb1JvdTZ5eERY?oc=5",
+"ozet": "",
+"kaynak": "ESS News",
+"tarih": "2026-12-03",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Cambodia’s 1 GWh grid-forming battery passes large-scale black start test - Energy Storage",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdjRjUkEza2VLNmdCbXVwY1RLZDVjbWdCR2VEMm1leHJYV1ozNnNTYWNDWDRsSW90cTNwc1hiRTdtbW1jeVhhTjVUb3ZEOFBBUzZZcGY3Mm9mYWJiSGluTHlEZEFLMVZ3RmdSaUhWVmQwRENGOWEtNG1ocVhKdThLNHhLaF9xX3RMbk5iZUs0TWtjZ29zR21MLU0ydXBld1djbmVRRk82blRmbUdicEE?oc=5",
+"ozet": "",
+"kaynak": "ESS News",
+"tarih": "2026-12-02",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Fluence scoops two wins in the pv magazine Awards, Fox ESS takes publisher’s pick",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb1RJczVXQUdPVnRkUC1zUWpwUTZFV3lIc3BzWTNDdjd6OVNSWlhfWTJWVGFxSGVEb2VwTzNaOXNOQTdHVWFTR2g5eEhvV2o3V0pxZlQtUEpmMjJQenlzbTd1bTVmbENmY1dmeUZPR2ZDSVd0VFd0SlFzNWdTbzhzWE5YSnExX3hPNTNHR2xGRGExNkRROTBoUzBBejdXN010OTBjanlfS1BTeFlnMkdMVXROT0RKbGs?oc=5",
+"ozet": "",
+"kaynak": "ESS News",
+"tarih": "2026-12-04",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "48V Solar Storage Battery Suppliers: A Ranked Comparison for Integrators",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGUzUWltLWFiT2tuejlLcTdIMzNfRUlNNHlJcEctOEQxdkQ2Tk5EbHptTzFIR3dBRlBqdlZGWUlLdFdvSE1Wa2I3SDk2ekJIcWtSaVNaQUdMMmtLZHlTdzRZcUx0ZmVDV1BnTVBrT1VDY1ZXcHRwVnNDQW0ya1MyTDU0cmxZblcwNURTUWQ4SVlDNGxYVE1mTkhfMlF2YWljVDVQTkZ5NWNKQlJpbTYzTkU1UQ?oc=5",
+"ozet": "",
+"kaynak": "EIN News",
+"tarih": "2026-12-07",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Battery industry chief calls for extra subsidies tied to domestic materials use",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yQU5UOUZWV042SjFMV3dTM1VnVWZJVnhsdU5TcHVTcXlodnE2aXNaNEhTNW1FV2pCM0hkdVVycUVwbVh0d0FRODNpM2JWOFo1VmJGcHhnMA?oc=5",
+"ozet": "",
+"kaynak": "헤럴드경제",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Energy Materials Market to Reach USD 189.5 Billion by 2036 at 7.8%",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWd0V3NUTHhkcWlDclU4ZGtMYVE5ZFo4RThodkpRdlJ1SElxRnhScTYzUW9ibDJxTXY2N2FMLXl0UU0ya3Y3VVdVel81cDU1cXlad19Ra3hYYWlrZDJMSW5FWFV6OE84WUxtamdTYWRzMFBMTU5ncFdNTVBGOGZ6MktRWHc0TnpnZ3diVWpyWE9wZjBRUWlUZnJrZ0VEV24yblNF?oc=5",
+"ozet": "",
+"kaynak": "openPR.com",
+"tarih": "2026-12-09",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "ARKLE Energy Raises ₹20 Crore for Flow Battery Expansion",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KOXFUOGdaM3didTgwRGtLdmRQTzdaQzlPRjJPdjFEb0JYdmlWdWQ4UkwwUFFQYzZQcG82WlI5X2NYRHN1dTNnYWpwdENKcVhTZ0R4LWxvMU9qNlZaV1dlZlhRWm8zYXVFN083SmpWTzRnTTJ3UnM3cUhiMndfQdIBfkFVX3lxTE9KOXFUOGdaM3didTgwRGtLdmRQTzdaQzlPRjJPdjFEb0JYdmlWdWQ4UkwwUFFQYzZQcG82WlI5X2NYRHN1dTNnYWpwdENKcVhTZ0R4LWxvMU9qNlZaV1dlZlhRWm8zYXVFN083SmpWTzRnTTJ3UnM3cUhiMndfQQ?oc=5",
+"ozet": "",
+"kaynak": "TICE News",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "CATL signs 10-GWh energy storage deal to expand in fast-growing European market",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMUxPMi1JQTg1ZjV4cG5DWGNtOVpMYUNPVFd4U25xWFhTclVjNzdZWWZ0NXAwYldXY0p6YmtWZmJnR1Y5MDloSURBNHpJVlAtZlhsRlBMcFh1V1d3aV9VZHU5cUdFY3pUMVR6R3NtTUJxRW1obGhiNENTazBaUnYzTkxWVQ?oc=5",
+"ozet": "",
+"kaynak": "CnEVPost",
+"tarih": "2026-12-04",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "BYD Fang Cheng Bao brings Shark pickup home to China over 2 years after overseas roll-out",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXNYME9mbkVtRTJXZVFmV3JpODdLaFNObEtmWDFsNUdna0oxNkNWX1pRUlp3YmxFbkJjVXB1WGs1VnNuWDB0bkFTZUVUTXRuangtVU5EUy0ta1V4cnFwLUp2Q0R0VFh0NlJLeWREcnM1R3V4VTBvSGNuOFdHYlZTa2FpUkxtOHRaMmZ1NmFB?oc=5",
+"ozet": "",
+"kaynak": "CnEVPost",
+"tarih": "2026-12-02",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "CATL powers AutoFlight's V5000 Matrix 1+9-seat passenger eVTOL with up to 1,500 km range",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHBPcDRTYVNDSEZWN0FGVy1LSXA1cjB1SjB4UU1KYk05Sm1fc3lBd3lOTWtNYlVEaHZ0QXZ2X01LU2k4YnFnbndvOURIc3JaR2kwWHl5TmFqZmJRaXRwZHV5NVpOQnJfN1ZINmg1b0szRElHbWNlV3FzempULVVRd0J2dUUtcnFPb1B5WA?oc=5",
+"ozet": "",
+"kaynak": "CnEVPost",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "BYD Unveils Solar-Powered Ultra-Fast Charging in Abu Dhabi",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQk0yUjM0M2Uxc0dsMkktRkE1dmNHSWo2WGxXYzYzSzVZMUNoMzY5UHpIbTgteGpJM2lFdHgwNWN5NlF3dERPZXZKX0ViQUNVTWtlT0lmQktTRkdjZV9yQ3Zvb0k5UWg2cFlSaFAxTDlsSUg5SkRJYk5SeFhzWHZNNk1jc3czSWY4?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-03",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Long-Duration Energy Storage and the Electric Grid: Considerations for Congress",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93Qmxrb1NJNXJkOFJoUzlJblNRY3lWbHZCTFZVbEdHN0tHanhBRnBlWlNwOHU1c2FNOUhTSTJpb0xLQ0NHbW42SmtycTlGbjJjbTBRNEM0Zmlwb2tfeXBB?oc=5",
+"ozet": "",
+"kaynak": "Every CRS Report",
+"tarih": "2026-12-09",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "China Solar PV News Snippets: CDP ‘A’ Grades For LONGi & More",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeENta0NFdjFtUmZHUjZRNWlWVlJHVFF5ZjU0MHg0REFMUkpSbV9sVlhpRzFlRmRpUmpUcTRUeXBWd1RKUVNrc1U2S3NMSlpUdnVKUnpWN3l3eUcwMEVxRHlabnJSYUdDV29wMFRyeVpwRm5oZUZZYzkyb1IzNzlnblpRcw?oc=5",
+"ozet": "",
+"kaynak": "TaiyangNews",
+"tarih": "2026-12-07",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Why Is the Battery Energy Storage Market Becoming a Top",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOE5Qd1hEQ2lWczhLTVAtcHpoVUpCZmF5dVZJTUNpNFdpSVJRaGxKa0UzOGJnZThNMy01QUFUalU5cFRCR3NrWlBZSzdBQWJ4T2NYUTMzdFFHWjZJbWlveUU5akZ1cnJ2QWtLZ0RRcUlpUmVIcGdNeHdyWE01NDJYWGFXUFkxUllmOEhmTlAtNWNPaFQwQ2c?oc=5",
+"ozet": "",
+"kaynak": "openPR.com",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Le prix des batteries repart à la hausse et l'une des principales raisons ne vient pas de l'industrie automobile",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQm9kSzdQeWUtdjJDamNRTWd2UTAwTnN6MFhrUnFFNTFqMTViQUhEb2N5M3RINjIyTFlZYUxsRkJqQnVOemtyTElxbmZRYjJfMURVTVAxS2hSdWNWcDFsV2JxV2J6ZzdLbzk3YmEzN1g2R25KYmQ1bDZLRTlfOTZMVWlOV1Znc25jT3doNm9QbW80VHppQ0FadUtn?oc=5",
+"ozet": "",
+"kaynak": "L'Auto-Journal",
+"tarih": "2026-12-02",
+"dil": "fr-FR"
+},
+{
+"tur": "haber",
+"baslik": "面向高性能钠离子电池（SIBs）的磷碳复合负极维度工程：从限域传导到应力协同",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OSXVjdnFGY09PZy01T1dpbFFhQUl1b3NTdDNXOWlGVGgzQzR3U1laVjAzNUxlcEgzVmMtNDRUZmtkSmYtYVNEOVh2UFNLQWZwQjZlU2Y0QjA2UnFRSXBtZHN0UEVwMGdhRlZ2cGx3?oc=5",
+"ozet": "",
+"kaynak": "生物通",
+"tarih": "2026-12-08",
+"dil": "zh-CN"
+},
+{
+"tur": "haber",
+"baslik": "贲安能源首个大型数据中心钠电储能项目投运",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mdThoYnJEbktYbXk0NkZDbXhtdkUtazJQRjdXak5DRDEzUnNOaE5VMUV5RGoteUtvV2pfaThLMEVkQ19rRTJ0UkdSdWpjQXMyLXNWaGJvZE1ibGNNNkxuU0RR?oc=5",
+"ozet": "",
+"kaynak": "国际储能网",
+"tarih": "2026-12-09",
+"dil": "zh-CN"
+},
+{
+"tur": "haber",
+"baslik": "比亚迪钠离子储能系统通过UL 9540A火烧测试 - 新闻和统计",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVVRyM2w0aHU3NmV6RzE4d0VuWUl4dXhTcVI3NGhzbnd5S1pDQU5wbmJXRkE2dzdEVEY1WkpZSGVKTzlWLUxqOU9OWmhOX1Y2Z2c2UDk5Sjd1OElZZHpVdW9hb0hvMC1BWkN1ejJscWNQOXNZekVlZVVRWExURDZLU2VVTWcwUmNEaGs0RnY4d0JLTGppczlGdHo5VEtTRU1LRlE?oc=5",
+"ozet": "",
+"kaynak": "IndexBox",
+"tarih": "2026-12-08",
+"dil": "zh-CN"
+},
+{
+"tur": "haber",
+"baslik": "【正极材料周报】德方纳米/厦钨新能加速扩产！容百科技又一20万吨钠电正极项目开工",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16enJWZ2VMeGljQ2VFTk9Cb1Bpcnl2Yy1pVS0tWVNCdTRWdHRWN0JfQU9iY05VLUJ2U3NfV3pYZGR5TjEyTEhqVXk0RTFfS3ZiZFVYMTJpZlpEWnA2V1E?oc=5",
+"ozet": "",
+"kaynak": "https://www.itdcw.com/",
+"tarih": "2026-12-07",
+"dil": "zh-CN"
+},
+{
+"tur": "haber",
+"baslik": "从性能边界到产业链全景图 不同电池指数的“赛道分工”",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSW9FMTBsYmhpdFo4RV9yV181bHRIY0xfTlM5bXhDMENWMmRJUzlKWnZSZ3lvQ1YyRE9tT0FJMkpmSFE4NUJObl9qYkVnQVhuM0V3eHVRdWl5TEhNRXEtQXk1aFhndWRWYmJ0V0Z4Q2tEQXdXeUhNd0tqRDVKSEIxdlJ6TQ?oc=5",
+"ozet": "",
+"kaynak": "微博",
+"tarih": "2026-12-08",
+"dil": "zh-CN"
+},
+{
+"tur": "haber",
+"baslik": "AI技術でナトリウムイオン電池炭素負極の機構解明が進展",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIM1kyeWFqcS1DeldSUm9QOWFvMDh5WWROamFHUnhTUDk2R0R3bVdSNmE0azlmWk84SGhjT2l0Y2M5a0haTW9GQUh5d29iZmtqNWpDSVFn?oc=5",
+"ozet": "",
+"kaynak": "Science Tokyo",
+"tarih": "2026-12-09",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "日野豊さん（基盤理工学専攻博士後期１年）が日本中性子科学会第26回年会の日本中性子科学会ポスター賞を受賞",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0RHBjSlZKZEZLcDE0WndIbmNTcks4bEtral9kM2Y1eU00bE0zY0NuRlpjRlhGSEl3R2J0a211bk84aFJlMS1yNTB0Rkk3M1lldjBqWERlWFlWa3RvWkR5QUhYWFNQb0U?oc=5",
+"ozet": "",
+"kaynak": "国立大学法人 電気通信大学",
+"tarih": "2026-12-08",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "【随時更新】発火しにくいモバイルバッテリーまとめ 半固体・準固体などエレコム・CIO・Ankerの12製品",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfRzZENWE3dFB4VURuOEdXamp5eWNKYzI0ZV9XMFdUdWp0ckRsdHg4MUlfczNCLUZDSUhXYmhLbmxJcnBvbmRUd1pSTkQzUQ?oc=5",
+"ozet": "",
+"kaynak": "スマートウォッチライフ",
+"tarih": "2026-12-08",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "ヒューマノイドロボット用バッテリーセルの世界市場（2026年～2032年）、市場規模（液体リチウム電池、全固体電池）・分析レポートを発表",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pTkVxNUd3cVg4QzVkM2psTUh0dE11TUxtcVA5S0FtRlRRZF9xYW56dTQ0Si1KOUZWSmVoVmZUcElOWkM3Vk1JUVV1OEJLVjQ?oc=5",
+"ozet": "",
+"kaynak": "アットプレス",
+"tarih": "2026-12-09",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "ベトナムの女性知識人たちは、科学を通して自らの夢を追い求め続けている。",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM3JVRXo1Z1k2WnNDRFZNQzBscWJiUGRXWlpfc3k1VHBBLWNGejg3djhibUFSbDZHUk04RlhsaEVXSGpJa3BxUFFvaUhiTTFHMEVrUkFPa2lVSTdlVGwyMmdvWERDTVozVFZDUUhUYWZPY1pReFdEcFZVcGFFaS1sY3A5MXJsRWpNYWc?oc=5",
+"ozet": "",
+"kaynak": "Vietnam.vn",
+"tarih": "2026-12-09",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "ベトナム人女性科学者3名を称える。",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qVTFhNnEyWXQyclRaZm9ESlpSVU5XQ0o4enZ3ZlZxVFRUTnZ5NjJKYkFOYURHTFlKZTg3enBmZ2FlSi1kWHdTOUtvMXE0a3BCV0hEZTBranhkMkZ0NXNsamRkOHRDNEJOeE1LZlNqc2s?oc=5",
+"ozet": "",
+"kaynak": "Vietnam.vn",
+"tarih": "2026-12-08",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "ロレアル - ユネスコ奨学金2026：世界的な課題を克服しようとするベトナム人女性知識人の志を称える。",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNajBUTkdpNXhGczZHMUcwYmlXSFJ0aEpiaFJ1cFFNM2dwRUY0NWNEMTZRaThOMUNlSEJrUWZTdVVCSVVmU3ZmRldwS0ptNTBoNUhGSTJiS09GZHdwNGlFTzFGbDB3aThoTXB0N1VHekNQa015RTlFNkloNzhUb2FRVnlncWlXZ2NCXzZHa2owVjhZUDV1eUdOQ1c1dEl5Q3NEdGNmdXB1SU1RcGRFZ01GT1NXalBEN2dENU0tNGpIOFpqTXRISE54d2xwMGpIZUhm?oc=5",
+"ozet": "",
+"kaynak": "Vietnam.vn",
+"tarih": "2026-12-09",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "科学分野における女性の地位向上に貢献した3名の女性知識人を表彰する。",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGVJalhvTEIxSTg3T1l1UzVmX2dKUEtnZll0R1Jic3F4MXJ4bTF3dXN1WkVLa0E2QTVtWUZMaEhKMXFGeTg3U1lqM3AwcjY1N0NacmxKY0JFaGJ5N1ZsVUNYWkNNS3FVN2RBUjdYUjI2WHY5S25UM2FnZzdSY0hjMFNpX2REd2xaQW80UzFSaXFQdUE?oc=5",
+"ozet": "",
+"kaynak": "Vietnam.vn",
+"tarih": "2026-12-08",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "新CMが12/13（日）より放映開始",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56aElmZlVZRGVTZWZzYWV0VW1keEp4T2F3YnNwWGZ4UEkzYUJodjltN2U3eUxGSU9lRG04QmZRaVdyYjdBMTh1OHZaWlJ1TW1yWE9vOERWUFBnQ1lmNWtoSWIxUmotRllUeEs2REdjWXAzZUVoQVE?oc=5",
+"ozet": "",
+"kaynak": "ニコニコニュース",
+"tarih": "2026-12-09",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "ベトナム人女性科学者が、喫緊の課題に対する解決策を模索している。",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1Z6NWJpbFhTLS0zbEtfX213QVRja3VPQkhIdmJjclBnM2txV3Q0WXAxYkNmWXlRVVV1WjFLb2lCLThDY3dwUm1VMDlwcktxWGNQWE44bm42VElKUENUM2o2TzZONi1qcWxpVjlwdndKRDdDQzhjOHloY1lQRWU5cmxBekw0RmxURkJSMUpkVndqX3Bk?oc=5",
+"ozet": "",
+"kaynak": "Vietnam.vn",
+"tarih": "2026-12-08",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "3名の女性科学者が、2026年度ロレアル・ユネスコ女性科学者奨学金を受賞しました。",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMUxZZURnVnRPZkY5SnJ1bTRKLVNxeFV4TFBseVg0NzZKLUhNSVdKS1V2QnBKU2FjZndYMTdMTnlLTXZiR3FsMHBjNzBGcXVHMGRVLTFDOU12RVZDanhCd0NtOEIwZjBpTlZ1OHRpNmhDcVZXMTZyZk9XUVAwUDlzMG9tODh5UHhoTEZlcUZTQlNnMktFVk9jdkJMVC0yUXFmeUxhQ014RTl3d1Jqa3c1SFRoOXlwQQ?oc=5",
+"ozet": "",
+"kaynak": "Vietnam.vn",
+"tarih": "2026-12-08",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "3名の女性科学者が、2026年度のロレアル・ユネスコ奨学金を受賞しました。",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR2w5aDJTRFRyWEVmMkdFSGZtV0ZZakxMbHhwaEQ5enVqS1Z4Q2VnWktRMHR2dmp1OURJckpCVXRwam1BY0NxWXlHbm03d19vQXNLelV5Nm1Bemc3TW9ET0lJcVRuM0dzWmdVd19kQWo0azhGT2tWSnVmTjZ6TUF6RU1KOVlUVVhpeVFtbzQxUQ?oc=5",
+"ozet": "",
+"kaynak": "Vietnam.vn",
+"tarih": "2026-12-08",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "日本電気硝子、関西で新CM「ガラストーク」全3篇を放映へ",
+"url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oeWhib0J1dFBqMnV5bFFCRGdqUU9YT3ZPT3dxM285TFpzcE41VzJVOXV5TE1tbm51ZlZLQ2VzaUtLM1VXSGQw?oc=5",
+"ozet": "",
+"kaynak": "Dellows News",
+"tarih": "2026-12-09",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "Anker、史上最高水準の安全設計で厚さ8.6mmのモバイルバッテリー発売。半固体との違いは？",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUERKX2RMTmdXX2pyb3BWTklnYV9WbTZERnVNUHJranpfRjV4bkFtNHNGM2xHTmxNVm5PdEh6OHNPdnA1cUY2TG9WN2NiMFViZGhlM09LWjltLUtwMTh2bE9zWS1zcXNTeW9ldExiSFlzcS1vOGdnRWpJdzFsV3d4Uw?oc=5",
+"ozet": "",
+"kaynak": "携帯総合研究所",
+"tarih": "2026-12-08",
+"dil": "ja-JP"
+},
+{
+"tur": "haber",
+"baslik": "L'Oréal - UNESCO Bursu 2026: Vietnamlı kadın entelektüellerin küresel zorlukların üstesinden gelme özlemlerini kutluyor.",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeVBzR2g0MjR4TWFjREFGZ1Y2dnV1OUlvMVRQU2thNHdUZVZkbnpMZUhQV1VGbUs3cWJwZFBKREVMS0FrUDQyTGFIVVVzb2VBR0hnNUdjZm9fNDZYVTM2MWwwMmNBMG0yQjJQQjZDWDZnamJkM0tMNHRYMHhmaFV3SDA1M2JZaXpkUEdvNGRycGpCZ0VsTlNtTlVFY3pobVVCcDN3d0ZkTkhQRmxHRC1pOTktS0N6WFFEQnpxUklXQ1NCeXNkOTh6bGRfQ1dLTVo4?oc=5",
+"ozet": "",
+"kaynak": "Vietnam.vn",
+"tarih": "2026-12-09",
+"dil": "tr-TR"
+},
+{
+"tur": "haber",
+"baslik": "Joint industry paper: Transposition of Article 20a(3) of RED III – Key recommendations for Member States",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZklUMVJTSGgxM040Ui1Fb2VSZTJXeFlFQi1rT19qZlQ3R1RhUHhmY0FpRlhDaUtCQnQxWlA0aW5DSk1pS2ZYSlNSY2I4TGxMNjllMzYwallCY0Q0TFJ3QldveUkwcXBObVNaLTBjTXJOcUFhTkRyX3RidGxjRjJKby1pUmxBSjVTQXhaVGxIaVdyc3N5cTBOcXpXTnZ6SHlnNXJxM0g2bUJRVWZ6RDV6WEI2YXotVVFVc3pXOWtlNzB5bHREYnl6c0J6OGx0R3c?oc=5",
+"ozet": "",
+"kaynak": "ACEA - European Automobile Manufacturers' Association",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "EU strikes deal on new TEN-E energy infrastructure rules",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZl9PTmJsZFVMZTBTU0RQMUx5N21KQnAySXd4eUdDTjU3TV9WZ2NLTHlJVmh6UWk0bnJfa09CMWotUGozRUlTcTh6N19vVTNSQnkzSXFJMjBPd2xaSmNybTlZVWt6MFJVTkw3NUVEV0I1MDl1cWlrN294NHQ0VWk4N1VwQQ?oc=5",
+"ozet": "",
+"kaynak": "Power Technology",
+"tarih": "2026-12-02",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "UK European Partnership Bill Passes Commons Second Reading",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeTFUTFllNXRMZ2lrUnJ5c1BUc3hiN0lPV0lKRlBjVDRNY19ldmM1cDF3SmdEMkNSWXQ0cDV4ODVKTWw1QUppNEE3dERpZ2pTbkhWcEgyUl84WnRjUHltc1BGQklNTE54dzZzY1Myd1VBSFkxUGg1MThEaFJNdlV6bVNoUkRCM3Fpa1dnUER0U0VmZw?oc=5",
+"ozet": "",
+"kaynak": "Outbound Investment Group",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Ember data shows BEVs outsell gasoline cars in EU for the first time",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT080Yk1BS1RHRjJGRE9sTUhka2JVS2ZnSk9DT3NlakZmYU9lTjVfWWZtSGFiLXA5eFZUUFdfeTAyVVZsNWk4MWZQYllwUG13Ym50SnhMZjlibEp3ODlRV3FDQmcxeTRKRm9TVlFhX1lWSmlNVHBLdERNRTNWQTlQVmVNemJweXBnTEpNQ3M4U1ZXWE9vNC1SUFFhcXpUMUNkOTRqaGMxMzJUVm81MnB1SEREZnZQekJYMXVOaGNIaWF6eV9o?oc=5",
+"ozet": "",
+"kaynak": "Electric & Hybrid Vehicle Technology International",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Why the Lamborghini Temerario starts silently, and how to wake its V8",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yOVlMUTZnR0xfS1hoWHktRnpSMW5uOHpNQy1JaWdZZWxkdWExTEVtXzAwN2ZQU2QtMm1zU3dQSXVxZG0xdEE0ck8tUmhLcVRlNlN3UG1tdXhhSDhXa25zem93Q3k5bjRhNlk4dVN2Z3FDR0Jy?oc=5",
+"ozet": "",
+"kaynak": "AutoNext.co",
+"tarih": "2026-12-03",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "SGS : EU Adopts Restriction on Long-Chain PFCAs Under POPs Regulation",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWp1WGpEMmV2dmFkb2wzRXB3cXlCUWVIbXVxc3JRT2JPSHNVbWxDeXB4RE1pXzB0QlBHdEllLTctWWNKcWNrTmJJSS1IMFE1aVRTTl9KQkVzSWlQTjh0UzFBOEt6N250bS1JTkwxM2VIOXl3ZkQtSXAtSEhKczd4MXVMZVVydHNudUxWbnNvYXY4OWszRFRrZkRWWUhoVkZ2TTdNcmo1VUd2ZGZyeldlMnJGcGh6S1hySHRTOQ?oc=5",
+"ozet": "",
+"kaynak": "www.marketscreener.com",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Electric Vehicle Battery Recycling Market Size, Share & Forecast 2036",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WjQwb1k2dERFWkh3bEJuVFZUY0VBYmlNeUpCQ3hoOFZyVE1NLXNFNEptQ1ctTGpTaUJDYVE1Y3hQQk5mMjZ2dEh4c1Axb1gyTVJ0Y09sVFdDWmZMTElQRFR5Sjh2Mmt0c21YMGt3QmVwNEY5cGJwWG1hcw?oc=5",
+"ozet": "",
+"kaynak": "Fact.MR",
+"tarih": "2026-12-07",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Tesla Halts Gen 3 Wall Connector Sales in Europe Ahead of 2027 EU Rules",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnlTWi1nOUMtNTZOWURSd04weS1mQmwtT3JOS2JvZEJPVmtGcnl4NUdQQzl1VGVyLVZBbm5Wa0ZxSVVPTTFzM01DTTQ5UFdFZ0IwRVRoYWpJSjdFTnlpUEM0Q0dXekJYaGw3Q1dKZllDejVGRnFvQ2ktQWRMOTVJN2FJSEhGSmtXTTBwdFllM1NoaFNwYW1oTlIwQUtHMmo0MTRidm40NGdldw?oc=5",
+"ozet": "",
+"kaynak": "BASENOR",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLVRhR2JVYU0tdGpCejJuZDJUZVVSODZOMWtnVWJRc2lSNlI0a0YwSWpCN1l4SEhaWDFycGc3c3BRQ1NqbkQzbF9vRTNRcnFFNng3S3ZQZ0lFRDh3SXJxNU9TcFZWUWR6RG5scXd5TENLV0NaV2NUMU5aWHE0ODZHZ2I3Y2p1Rm91Wmh0czFzT25WQ2MtRHMtQ1R6TzNjOS12YWJjcklEcV9adG5VeTc2SQ?oc=5",
+"ozet": "",
+"kaynak": "The Maritime Executive",
+"tarih": "2026-12-03",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Chinese CATL Supplier Scraps EUR 58.7 Million Investment",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYktka2ZHMmNrQm11NTVRWEFYNE1xTy1YUWYwc2xsdDNoTHJ1WE1oZTdxRkpBbXZ5NmtWTW1NQjBmeVVaSGVPYmZFajJ2TjhsRXUwUTFMS3pZN19rNmt4WTg4YVdHRE1OX190eER5OWpIclp0TFJLNG14WmZZeFlzMVNEVFk5WXAt?oc=5",
+"ozet": "",
+"kaynak": "Hungary Today",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Federal Drone Parts List Names Motors It Says Carry No Cyber Risk",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnFJQnM2REFNMjVvcmZnQmhlcUd3MnFBdXkxNE00XzFWWGpRcFRtY0lHYXA3N3VDYXl1dTY5eG9hUHY5ckpKVDZNeWhpQzJXbGdFa0xIZ0xCS3N1a3M2U1RfN2RNSzRxYV8tLXpGYldpN3lRNktPS2lJT3RQQTFkTFl5NElNWElWNE9kZTFDdFFsSG8?oc=5",
+"ozet": "",
+"kaynak": "DroneXL",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Chinese automotive supplier cancels EUR 58 million deal in Hungary and cites the government as reason",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zbF9EWWpCc0hKem80XzV5dlJxcnA3WXhSODF3V1dnWC1IV29JTHpONzIyTl9VR0RrLWFsU0t4b0xfUUs4eUwwSV9rUXF2dDQ1QXA3TkhhWnFtMDJlekNHNk9Nd0Z0NnRxTUlkb3BxX3N2TE5zNDk1MXBJVQ?oc=5",
+"ozet": "",
+"kaynak": "Daily News Hungary",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Subaru selects Siemens digital product passport for European vehicle portfolio",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc2lKT29SSFZoUWdiZTdsM1ZlYnZzTEFIN3FLUzY5OUNnTjlnZFB6WUtPZlNrR2gtQTJDSXFZRktWeHBzcHFaZ1BTS2ZRMUFOcEVfeWlKeHRwUExXQkJpMGlJVkVhYjlBcnlwZUVWYXhYbk9jRnI0N25iS2htLWpMRmlqX3otUEZnb3dQS2p2QVE3QnU4OU9pZFNkcTl2Uzd5dEJfLU8tSGNHMWxkY29JSFFobnlFbUcxZG1KcnpLOVF3NlZSbVBaY3N1Z1dyYWFW?oc=5",
+"ozet": "",
+"kaynak": "Robotics & Automation News",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "The European Parliament unblocks Made in Europe with different rules of origin for each industry",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamJTSXBxd01jeExIcHlvVTFPQTVGM1lHWTFjT21SNjR5cm54Z09Cb1c3dUczWnVpc1ZZR3JjRlJTRXd0X3JQOHZhdnBVcXVjbS1PWEN3SGItNl9SdzNNQ2pzRTJqRUI5a0loVUIxZUZXNHVycTFuY2pETG5xSnhKVVcxbVhQQ2x6R1k3am1Hdlo3QW9vdjBWRmpJTlExUDh3MnI4bmFnNGFoUXkwbHBnU05pNFM0Q3dRMlBEWV9MVGxXQTZqNmx2M205dFDSAdIBQVVfeXFMUDl3UHZxM2VqOUM5V2FteWNXWVhWcWI2Sjhma18tODRwUjlidHpQUHRiVDlyT3Z5YnBNZE00MFZqX3d2dGZwRm1WOUNhbnFuMWxpQnFONFUxNGRUdkN4S1lRb2VmUnlLTmFab0lCU2F5blpuRzBseXltVGM5bnVfYVNFVXhtZ0o3cnBneEUyVzl3SnFGMDZpMFdTSlNFclJUdDNjem5UOTk0a1VBSFYxLXBlVHVBc28wbFVXNmd6WXJCXzY3WXZxdE9xMXRYVXZlWGx3?oc=5",
+"ozet": "",
+"kaynak": "Demócrata",
+"tarih": "2026-12-09",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "[SMM Flash] Copper Smelting Acid Index Breaks Below 1,000",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMDdWRXlYQmozdXVnLWVTcG1sRTJYclRYeUthRVFRRmdKaXZxU2xwUkFGT2tnSmc3VjgzZHJPUEtHTU5BVXV3YXlTSlJ0WVNxdVB0Uy14QXNoVC1uVG9KQXMtcnpyR2ZfbTNFcFRaRDlVZXBNSE1FWHI0eEpIQVFvbzhpZi1MSElxdUFaWUNmVGUtcXhuWEJnWnBmNmYtcnhRbGtKejctcVN0clEzTDlEVUdEV3o1QW1OUnhGNl92SlJabE9zaFJEaGJFRVU?oc=5",
+"ozet": "",
+"kaynak": "Shanghai Metals Market",
+"tarih": "2026-12-09",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Nanofibers Market Size, Share & Forecast 2036",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Qlo2Z1h1akJlU1dLaXpDYVo2Q2hnYy0wdW1qTVZDbGVLVzgzQ2F6V0JDYXVPMjFDbVhJVkVSbFpxdzBTQTNkd1BNSTlZR3BYWDkxM2h2MURvS2M?oc=5",
+"ozet": "",
+"kaynak": "Fact.MR",
+"tarih": "2026-12-07",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Morocco wants its cars included in EU industry incentives",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0VaNzA1NXpsWFVnQUI5VUk3eDFEcndIak9ianZIcHI3MjVfbUZYa19NZ3U3WGhLaDRia3FZMndzUjlydWNKNzNWVDlvVzFLTjY3MzA5ZktlQ1FiN0FJLVVKN3NMNS1rTXR2VldSX3lSaHFFTW40dlZNNml1REVHYVQ3c1dHSXB2Z2ZHSlVXY1A1RDk3Zmc?oc=5",
+"ozet": "",
+"kaynak": "RUSSPAIN.com",
+"tarih": "2026-12-09",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Subaru Adopts Siemens Digital Product Passport in Europe",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1dYZXZmVHpQU1VLczhQbU45dmloNkNkYkJJbU5tbGk5REZlNjhBMGZQUFd5MFJJa0FoV2NzX3BLaldoQ3dZaDFuVEt3cnkzNFM5MG9QRzV0bzEyNWFBd2Y4dEk3RHFxV0dnUXZwMDcyNk1Qekx0c0hoaV9faklsQzZsV3lTcFNCbmZLVTF3?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "EU Negotiators to Meet on Child Abuse Rules Dec. 8",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNHZNOW5EbW9QVlJrU2xOR1A4R3U5bDc0VkJVUll4MXFyM0ZKekF1SFEzV1l0TTRVZmNCWjlQWEZRc1RId2xqOWpEZDdpbEUtZ28yTFEybkNFTTljcWhwaC1Hbks1cG5INFhxUUZCTW1KR0VKakFPTFR4cTU4LVBLSi1velVPUQ?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-07",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "EU Ambassadors to Weigh Loosening Post-2035 Car Emissions Rules on Dec. 9",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQUl6N1JESHR3ek5hdkJBckI0bktwaUlFa3dHc0JiTzlLZEFfTmxQVmx4VGdyQnY3TmNYeDNyTGVWdnZSLWhrRGFlSDEzcTJTa0daczVsdnk0MU0zT1hXOGFjN1V5ekUxdlduUUpEN2laRGN3QmxqaU85eUcydDNDWHlfUlA5TWhNaDV6WXBn?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-09",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "EU Methane Rules May Reshape LNG Contracts, Report Says",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kR3lSRkwzN0EyUDNydzZoMnlZMWhhZDNFWS1IenRtampaQVZ5QVZiYjRja2JmQU1Ddm1Wa2QxNXduT0ZSQmtVejBQTTM4RFNMb09MaE84akNYSENNOEl6ZTk0ZFpWeFNVMXFKdnNOMW5UV0ZnUEhTTQ?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-08",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Neue EU-Vorschrift ab Februar: Was sich jetzt bei Batterien und Akkus ändert",
+"url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMzNZZHJiTGxXTU1RemNNQUl1OGQwNldUclV5akFNcUdqOUpKTXNjeVA5Z2dad09pSW8wNGs4Umhia3RGZDk2VXZVVFZXUGVEMzFQM3E2WFV0SlVqUFZOOFJxQ3B5OTlJUnJwYzRyVDR2S1V5aXV4ZWctZmRKNjFkWUtuNUkyZFhSdEJWbUptRlloTWFFQ19TZGxMaE0ycHlVZUdzaXQ4ME5VQzVjckJPWG5FQV9LS19nOHpDelExYVJMQlhkZXA4a1dMUFRqdGxGQlJ2Ull6eVlYQ2RoTGdmVFZwdWhTTG9DWkxRSHNjZC01LTZpekE?oc=5",
+"ozet": "",
+"kaynak": "CHIP",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Die EU-Batterieverordnung schreibt vor, dass Akkus in Überwachungskameras künftig vom Nutzer selbst ausgetauscht werden können müssen.",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNXzFkbFJ1aGw5ZXBVcVNDeWJ0MDZrMjhQbWZGZ3NkVnJGMkhnOV92RmM3R3NpdUlYUEpYWF9nWHREaGtMamlkaE9XRVkxZFpDSEZvLU5GVjdFUjloWWdRWU5WWUJBQm9LU1BvWWNCSmVUdVNmaHNlVjFGVFRhSXcxYW1iY0kyNDFqYkNQQy1iOUN5SnlJeTJHM0Jucw?oc=5",
+"ozet": "",
+"kaynak": "Heute",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Neue Pflicht ab 2027 – EU zwingt Hersteller zu Wechselakkus in Kameras",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVHBfenNndkdXem1CNXJWc3FwN05IWXg3dnlicXJQNUY2RG03VDhHMjRtVDJlaGtIeXlfWlVNVTM3QnZTMGFtZC1FbW5DeFF6VzRGUzZhUGlVQ3FPT2FKVHBYMTJkX29JWnhkaFdTM1hzdU5rRkMyM1VDWE9xY1B0cnhpMTA3c3c?oc=5",
+"ozet": "",
+"kaynak": "Heute",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Elektrik Piyasası Bağlantı ve Sistem Kullanım Yönetmeliğinde 19.10.2026 Tarihli Değişiklikler",
+"url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNaG4xTnQ0QkpxcDU0NDhWeU1Hc2h5UTVSRnNzV29tV0hTTU9fbkxpWTJEZmQwZTRWUlpJU0FRSTE3SHBNTk11ck5MSDZJM0ZnRVZRY0VHY29fWWc2eW80cW5ydlo2SDEtY1Q1cWdLdGxzRks2MFdsaHpCeGlQRGxMTjhNNVlUZ1loR1AydTNRbnpGR3dVV2wzMEZvN0hERzFuTHNrcmJ6YjQyNTd0OTdFYm5CZ1RKa0ZHUWdhbXNQRTZReXVkSFhFVW5SanpSQ3ZzblhIODV0Vk42OUdCajFmUGJTUUc3aWY4V1RmTHpmWjRsZzVpdWZSalpBLUVVQTZlZUxvZlhPYWNyWEJpWHVxZmpsb25PUTdZalltWGpGNDdLZjBCSUVNbmxFTjBQQQ?oc=5",
+"ozet": "",
+"kaynak": "Legal 500",
+"tarih": "2026-12-08",
+"dil": "tr-TR"
+},
+{
+"tur": "haber",
+"baslik": "Depolamalı enerji üretimi yatırımlarında yıl sonu tahmini 1.5 GW'lik kapasite",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWWhBcnY5NUhBS3NxNlJzYmZRT0VmMVBfaklXQ2xhVTJSd2RXUWNuQzZTT1pEb0wtX25TTVA0NkV5THpPLUtpN0NDVjRYY0ZqMVBJX1d6SExydTZ6aDQ3RVVfQVlXQjVNbVZGdXd0MFZXU1pZVlVOVEpST1IwLXNHRXBZajZkeENTNWo4cWpMcEVSTENiUzR3U1JOWEtubkN2bGJkUVhCelN3N1lzRFdTSU5pZGhFNzNmdzRNYnFXWjlSX3A2dmV0VG5BS3c3U29TYlE?oc=5",
+"ozet": "",
+"kaynak": "Ekonomi Gazetesi",
+"tarih": "2026-12-08",
+"dil": "tr-TR"
+},
+{
+"tur": "haber",
+"baslik": "Uçarmak, enerji depolama teknolojilerinde yerlileşmenin önemini vurguladı",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkhvOGhQdHc3YjMtVGt5OEdxXzk2dnlNYUNOdEJMLVpROE1BSkJoM3NldThZNWtacVAyRUdNNnpBblFtNGk0NjV0YTJmRk0zZHhpbmRPamVqS25weFUxMDlkYlpueEQ3cWdNR3NNRlI1NU44d3UzTmVmOU1xdm5kZ2UtUGw0UVZ0RGUzaGNOQjdKdUpFQTJ3YVV0YklzX3M?oc=5",
+"ozet": "",
+"kaynak": "hibya.com",
+"tarih": "2026-12-08",
+"dil": "tr-TR"
+},
+{
+"tur": "haber",
+"baslik": "Uşak'ın Bağbaşı köyüne kurulacak GES projesinin ÇED raporu halkın görüşü için erişime açıldı",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVN0TnJUZkVtSkk3bFQ1Nm5wWHR2dkxGZW8tT3NsLU1mOWhQRTduYWVhMjVXVm9wbHhsbVlEdlZ2cGFrYjNQTy04ajd0akt4bkhXTHIwWUMwV1NHWGRhbE5UVm80MmpSVG1GdzBHQzBRUEpVdUt3YmNJSWdBVVoyVUM0R0ZPOGRLanlPSzFKT250WWFaNzk5YmRxR1MwNUE5UWR4OHVwNXVidlJkZ290cGF1czRsLUtjTUh3eQ?oc=5",
+"ozet": "",
+"kaynak": "egedeyenigun",
+"tarih": "2026-12-02",
+"dil": "tr-TR"
+},
+{
+"tur": "haber",
+"baslik": "TÜREB Yönetim Kurulu, 2027 Yılı Yol Haritasını Belirlemek Üzere Toplandı",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVG1zT0djVk5ZQVpwVlU0X2ZseVlwaUY0SHhxa2tONldkY291c3RhREtlNFBVYUxkZmRXMjlnWW91bFgtdXhheTdEMVdabjdLaEhtTG1ucXhiYlNzeWNVdzRtWUk5OUQ3RlZNenFRU1l0QUNqQUNrMlREWnV6Z0J1NXp5cWdJOU02TFlfV3JHZmQzb3p1SGFvbXRIQXd3MWZ1X2lCM2RrUEpNeDdvRngxUU1VRzhVVm5r?oc=5",
+"ozet": "",
+"kaynak": "Enerjimagazin",
+"tarih": "2026-12-08",
+"dil": "tr-TR"
+},
+{
+"tur": "haber",
+"baslik": "Tekirdağ Kent Konseyi ve STK'lardan Saray'daki RES projesine itiraz",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPclA2QUplZlBNekY1YVBQbFlEQ2VfUU1tSEVlM05uSXNZcTVWWElRbjJIT0JkWmtKUzJOWmpwVllZT0VFMEp5TmVoUW45VDRGel9zei16VmJLSE1wQUIxY20xQzN5UmQweG9rV0U5WEtzOTl3a09Od1laOTVVZHdJQnZSUFp6WWRQaTUtT3RyNlk4aUtKX2dmN9IBmAFBVV95cUxPclA2QUplZlBNekY1YVBQbFlEQ2VfUU1tSEVlM05uSXNZcTVWWElRbjJIT0JkWmtKUzJOWmpwVllZT0VFMEp5TmVoUW45VDRGel9zei16VmJLSE1wQUIxY20xQzN5UmQweG9rV0U5WEtzOTl3a09Od1laOTVVZHdJQnZSUFp6WWRQaTUtT3RyNlk4aUtKX2dmNw?oc=5",
+"ozet": "",
+"kaynak": "dokuz8HABER",
+"tarih": "2026-12-08",
+"dil": "tr-TR"
+},
+{
+"tur": "haber",
+"baslik": "Enerji depolamada 2027 hedefi 5 GWh: Türkiye bölgenin batarya üssü olmaya hazırlanıyor",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2JZeVFHbXhidE56bnRaUTBzQmlrLWMzTUh6QzJTSnhJek16eG1IMHRpQkkxVm5QeDNmR0loYW54d0FDVTBuUG5xNnVsUWd2SmFlN2tjQklFSDZKNmU1eWszVEtKY3hLLVFmRU9nR1pGcFZNd3pZcmowZnczSDVlWFBIMDFwQzZqajBpeS0wVU1ETmY5bVQ2OGxRbkxWRnBWTHVZWlB4ajNOOHJKSk9uY2FnR3Atd3pUSXc?oc=5",
+"ozet": "",
+"kaynak": "www.baskentgazete.com.tr",
+"tarih": "2026-12-09",
+"dil": "tr-TR"
+},
+{
+"tur": "haber",
+"baslik": "Bayram: Hedef bölgenin batarya üssü olmak",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTFZIaUFKRnVhMVdNWHFvNGRfMFpUdzBrcHhuTGpHSnRDYXZRMXpWc2dDVFpOeWJObWxEcUpYS1VOVnNGdFRQeEFnakI5TVozdDA4YS1oOFU2NkpuMHh4VHY4Q1ZrNkN2NmQ0Nm1kTWdZUEc3aEF4djZrNllZU0NwY0tTUmVGdmk1dEd0c1NqRF92ZWV2ek5wQnpRNNIBqwFBVV95cUxOM2hTVHYya2V5eXlXbWpzWmZ4aFd4YXYxYktXQnRmZXFiUDdvVXZwSGFlWGVoLTEyTUNvUjZqZTlBTG1OQWQzUEp5YVNjY2dCSW02Qno5NTNYMlNQNTl5WlZzcUswT3NWOUllMVUwX2dzaldzTndYbkVaOWVCYk9zSkN6Mmxqb0xPaVNUZThBTmptVlpFZndDb1JtWVhaaXNvaGxfb3BvRXpvOVU?oc=5",
+"ozet": "",
+"kaynak": "Enerji Günlüğü",
+"tarih": "2026-12-08",
+"dil": "tr-TR"
+}
+],
+"Balkon GES (tak-çalıştır güneş sistemleri)": [
+{
+"tur": "haber",
+"baslik": "Plug-and-play solar could be coming to a balcony near you under new Colorado law",
+"url": "https://coloradosun.com/2026/12/08/colorado-plug-in-solar-rules-jan-1-booming-market/",
+"ozet": "Colorado startups and clean energy veterans are now taking preorders for balcony-sized “plug-in solar” panels, as state rules opening the curtains for the popular green home solution go into effect ...",
+"kaynak": "The Colorado Sun",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Balkonkraftwerk richtig aufbauen: Der ultimative Guide von Montage bis Pflege",
+"url": "https://www.msn.com/de-de/technik/erneuerbare-energie/balkonkraftwerk-richtig-aufbauen-der-ultimative-guide-von-montage-bis-pflege/ar-AA2jaX2G",
+"ozet": "Von der ersten Schraube bis zur optimalen Ausrichtung: Unser Guide zeigt Schritt für Schritt, wie du dein Balkonkraftwerk montierst und maximale Erträge sicherst.",
+"kaynak": "inFranken.de via MSN",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Schluss mit verschenktem Strom: 3 geniale Upgrades für dein Balkonkraftwerk",
+"url": "https://www.msn.com/de-de/nachrichten/other/schluss-mit-verschenktem-strom-3-geniale-upgrades-f%C3%BCr-dein-balkonkraftwerk/ar-AA2ja7QA",
+"ozet": "Dein Balkonkraftwerk liefert Strom, doch abends zahlst du drauf? Wir zeigen, wie du mit Speicher, neuen Modulen und Smart Metern das Maximum aus der Anlage holst.",
+"kaynak": "inFranken.de via MSN",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Mit Premium-Modulen: 1000-Wp-Balkonkraftwerk unter 390 Euro",
+"url": "https://kaufradar.spiegel.de/energiesysteme/mit-premium-modulen-1000-wp-balkonkraftwerk-unter-390-euro/",
+"ozet": "Wer sich mit eigener Energie versorgen möchte, bekommt bei Kleines Kraftwerk nun zwei sehr hochwertige Solarmodule inklusive Zubehör mit Rabatt. Wie gut der Deal ist, klärt der Check.",
+"kaynak": "kaufradar.spiegel.de",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "EcoFlow STREAM Ultra X im Deal: 2000-Watt-Balkonkraftwerk mit Riesen-Speicher",
+"url": "https://www.msn.com/de-de/nachrichten/other/ecoflow-stream-ultra-x-im-deal-2000-watt-balkonkraftwerk-mit-riesen-speicher/ar-AA2j7rI0",
+"ozet": "2000 Watt Solar und 3,84 kWh Speicher: Bei Solarway gibt es das Set mit EcoFlow STREAM Ultra X zum Spitzenpreis. Alle Details und Sparpotenziale im großen Check.",
+"kaynak": "inFranken.de via MSN",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Startseite Kaufberatung Balkonkraftwerk im Winter: Lohnt sich die Anschaffung?",
+"url": "https://www.tagesspiegel.de/kaufberatung/balkonkraftwerk-im-winter-warum-sich-solarstrom-trotzdem-lohnt-16379032.html",
+"ozet": "Auch im Winter kann sich ein Balkonkraftwerk rentieren. Wie hoch die Stromerträge ausfallen, worauf es beim Kauf ankommt und wann ein Speicher sinnvoll ist.",
+"kaynak": "Der Tagesspiegel",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "30 oder 90 Grad: Welcher Winkel dem Balkonkraftwerk im Winter mehr bringt",
+"url": "https://www.ruhr24.de/kaufberatung/balkonkraftwerk-im-winter-lohnt-sich-senkrechte-montage-cc-balkon-zaun-ertrag-wand-vorteile-94550633.html",
+"ozet": "Die meisten Balkonkraftwerke sind auf 20 bis 35 Grad geneigt. Im Winter steht die Sonne jedoch deutlich tiefer. Das verändert die Rechnung.",
+"kaynak": "RUHR24",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Balkonkraftwerk mit 5-kWh-Anker-4-Speicher bei SolarMars zum Bestpreis",
+"url": "https://www.express.de/shoppingwelt/balkonkraftwerk-mit-5-kwh-anker-4-speicher-bei-solarmars-zum-bestpreis-9-1423868",
+"ozet": "Zur Cyber Week bietet SolarMars ein Balkonkraftwerk mit 5-kWh-Anker-Speicher zum Jahrestiefstpreis an. Dank Preisabsicherung ist der Kauf sicher.",
+"kaynak": "Express.de",
+"tarih": "2026-12-04",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Anker Solarbank 4 Pro: Noch Balkonkraftwerk oder schon echte Solaranlage?",
+"url": "https://www.msn.com/de-de/nachrichten/other/anker-solarbank-4-pro-noch-balkonkraftwerk-oder-schon-echte-solaranlage/ar-AA2g5dwa",
+"ozet": "5 kWh Speicher und 2500W Einspeisung: Ist die Anker Solarbank 4 Pro noch ein Balkonkraftwerk? Wir erklären alle Regeln zu Elektrikerpflicht, Anmeldung und Limits.",
+"kaynak": "inFranken.de via MSN",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "5 milyon metrekarelik araziye 400 bin güneş paneli yerleştirdiler",
+"url": "https://www.sozcu.com.tr/5-milyon-metrekarelik-araziye-400-bin-gunes-paneli-yerlestirdiler-p387916",
+"ozet": "Arjantin'in Mendoza eyaletinde 180 milyon dolarlık yatırımla inşa edilen San Rafael Güneş Enerjisi Santrali'nin resmi açılışı gerçekleştirildi. Beş milyon metrekarelik alana kurulan dev tesis, 135 bin ...",
+"kaynak": "Sözcü Gazetesi",
+"tarih": "2026-12-08",
+"dil": "tr-TR"
+},
+{
+"tur": "haber",
+"baslik": "Solar Isn’t Just for Homeowners—It’s a Climate Win for Renters",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObUFQSGtjd1BrNl9OVUc5bVMwV0daUVREd3R0d1lzMjZMejlLMF8yMG4xemZYUW8xbUZNNExMWFJoU1RCWTlZMzI1ZVRBYWhKR1BGZlUwbTY4TU42ME5jdnlVRFFhVHFIa19QMzZ0UjhBaDlXY282X1o2U3RwNU5IRS03Ym00alduRTRuV0gwaU5qdEJGZUdnUU0tMmc4UQ?oc=5",
+"ozet": "",
+"kaynak": "New America",
+"tarih": "2026-12-07",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Washington, D.C., residents could soon cut electric bills using small solar panels on balconies",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdlotbjllU3U1bEJscmtJamt0d3RKeEtXS3UtZ1FSamVjU1NUeGQ0SFE0UUdLRGdUZDdkRVUxQVNBN0RIczVrQ3JxSEcwY3hRV3dzUmo5bnhUcURBOTBzZHRDU3NkcWFBankwZllFYjJqbmtoUGJwcVhZbHZxUkZwWUFHU1d5R1QxVGZRMg?oc=5",
+"ozet": "",
+"kaynak": "Yahoo",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "New solar certification options emerge for the U.S. market",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZm5DZmQ3SHhKZFNxa0RwcDZMOG56SWJ0ZXFtQ05EZnJya2REbmNKZ3BtV3g1UDRtTFktTU56dGZlNnRmc2w0SnVYLVhHWmJDSGJsY1JXekh6ZGVodmJiVmRJOC01Y19McGowVEZyNVBPUHMwRkRyaDF4TnltV05QUUpkZGxsN09wV01zcXZPVjJIbjV1U0I5WGdHdzlhczhDdU1pbF9NOA?oc=5",
+"ozet": "",
+"kaynak": "Solar Power World",
+"tarih": "2026-12-09",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Governor Michelle Lujan Grisham. . Less pollution. More affordable energy choices. A cleaner, stronger New Mexico for generations to come. The Energy Affordability and Grid Reliability Council’s 22 recommendations outline next steps to protect ratepayers, strengthen the grid, and advance New Mexico’",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjl4dVlFT3lMVmZfWmZqTXZRSU1fUmd5a1hWak1ubGJMX0RxVkhVU09FR0VqajRfeXNVV0xFU2ItU3hhNE9FVHNrNUpWWmZoc2lBNG5ucXFXZWgwNGRDRjZCaFYyckNjZW1BRGtlMV9qQVBCbkcyVWpkTjFCd3lnWjdtSzZjeXJBSnBCd0c5NWZaRUJvODd4VHRBVWFwODIwV0x4WmF4QmxleXp2amdr?oc=5",
+"ozet": "",
+"kaynak": "Facebook",
+"tarih": "2026-12-07",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "I Tested the Tiki Smokeless Fire Pit for a Month. It’s Easy to Clean, Burns Hot, and Looks Great.",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQjl2dENKNEhOaVNtZEV3dnNQNnMxWWxSYWZudzRjV0R4c1hzSm91ZFVrRWZfQUJLQlNJNm1Zb3hYclBXbm1WNG1fd0NBRmVmcDVoLWtfanN3SFRPcU9qZmFwMzJKeUJXMUhWQTMwOVI3NU1talhIejZyTVhrekF5YVVSV3ZSa1pYX1lzcl9WSGc?oc=5",
+"ozet": "",
+"kaynak": "Popular Mechanics",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Innovate Solar, Power the New Future | MARSTEK x Solar Solutions Düsse",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTV9EZEdETXJkSUFUcVJGYjJURmd2bVgzZS10OUJWOTh3ZTR3SXJDcXJuajRpME1lRk1MSXNCUkNNYnZ0RWJ6OXJDXzdLODRka0dFNUx6YndNdGI3ZVVwLU1CX3NwaVFlWHdOWkRIaXU3aTZicUFxZWxTTkNyeHdzbXh4X0VWLUtBOGtNem5YZVJnYzd1T2xHOEJNLVpkR3FKZEZaenl1VmJaRU1xVVRuTm1abHA?oc=5",
+"ozet": "",
+"kaynak": "Marstek Energy",
+"tarih": "2026-12-09",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Top 10 Solar Ground Mounting System Companies: 2026 Ranked Comparison",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONjh6X3R6d190N2RqTlRqLVUxWjhpM0tHamdlaVhvLUNtNnVQbnAzSUxyR2ZCZmRFc05VR29XX1FPREZUMVpsTXptSmNTSTk3X3lpNjh0QlV0dW9OeVg1NnZHLS1xcnlqZWg5R1hkTy14bFJKOTVyQ1FpbXV5WllwY2JQdXBjM3dRMGdKejVsSUxVUmhvWkR6LUF0R3VkLTdXWS13Wm9RUHplRzJkSGQ0?oc=5",
+"ozet": "",
+"kaynak": "EIN News",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "OneHo releases Solar Arc P8000 batteries for plug-in and rooftop solar",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Za2syV0h0UkxaRkxkcnBOREZVZG5nNEJ3aDk2b0NIRkVTS3VrRkhsWDRZTFB1NXlfcVd0QVhjR0VyQW9MRUd2ZDliS3Bwa2pUdUJhOWhVRGViNmM0NFY2d1g4MGozYzV1dkE?oc=5",
+"ozet": "",
+"kaynak": "The Eco Experts",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Don’t Get Stuck in the Dark This Winter—These 15 Solar and Rechargeable Lights Stay Bright During Power Outages",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObm5xWF9PX2hQSDRQejlhbTg5UXlvU3NKYjJSN3BQb05QQ3JXM19LU2h2clA1TmdzSWNkUVFuRS1BRWNLWEdGLVBQeEVwYnZCTzJfOXRfZUFzRUtQVGM0eUhHT29UWm0td0pKMko2R1BXQjRmWjQwOWI3V0x3S1Vvd3RkMWRjNTBPR1lEemFWSmZZS21GTGQyTFg1ZjIzeTJRR3ZmblJ4eEpvNk0?oc=5",
+"ozet": "",
+"kaynak": "Real Simple",
+"tarih": "2026-12-09",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "UBA estimates 18.5 GW solar additions in Germany during 2026",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQkxPMkpCSXBWTWpHMW9EZHNQblVKQVpQVkhoLUJ2T1BNN2VkbmVYVlVfSEM5ZGlmYVBsNmVFd3RlRjdnanlWLTUzbEVMMnpncm1GTkRBM1NiWkdvWGliMmNKWm1oeVJyWjUxYlQ4enN1VHhWUjZta1djUUVKZTdyRFdUVnBDcWdENXJJeUs2T1JyWHdOREdVb0piYm5IMGl3OTB0dGdZSHJ2eXdwclpJTG04QzVrOUI5VFRCRjQzU0Y1eXlnWks2WA?oc=5",
+"ozet": "",
+"kaynak": "Solarbytes",
+"tarih": "2026-12-09",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "UL Solutions at Raymond James TMT and Consumer Conference: growth, margins",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeGpQVl91bmdCd1lYQ2xtcF9HVUpvalNKV0dtbUplZU9oLTdSRjFKdUFJN2psWXNDYlB0SEI3NjVmX0lEak5kMnNWS2RPRE45UkdTVDRzQ0RqMHFBeWxVXzVDSm1PMWRxN3lzek5xNEdHLU42SXcyc2RXUGpsckx5SVo2R0pzM283dWwtTk1rWnNRYWtsaEt2SUVsRjFMYmxySWRUWnpyTW1ZSGtoT01xd28tQklKQ3YzUW5faUN6NGtvSW1BVTFSVURzemVIUQ?oc=5",
+"ozet": "",
+"kaynak": "Investing.com UK",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "How to get rid of mosquitoes, according to pest experts",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHFjdms4U0RBa25VLVkzdlRmMjY4a19rdTg4dGNDVWktYUtWQ3lzQm9ROFg0TUxTeGV4WXEwLXdORmVqTlFabXg2aDRRU2RpRzRiWFQ3TGU3ZU5RNVBXZzFDbzZkWkpEU25YcGtSbG5PZ0hVX1p6NmJJRVBObkk5bElZVHVnY3ktWDRQTk14Y2ZERElLY3c?oc=5",
+"ozet": "",
+"kaynak": "USA Today",
+"tarih": "2026-12-02",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Germany Renewables 2026: Solar & Wind Capacity Expansion Insights",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPemxsRTBYS0lZTEE4R1dOYVdWMXJuUE53T2FuYWR0LXJzUTkwZE1VNVZZNTV5dDJIV0NIV1EyV1RoWk9GeFQ1dDh5NktDNkg0c01zaFlwNUY5ek15ZFIxZm9RNUhGaEtiWThLd2JZRE13bFdxVkpjcy1Ea05OMDhfT1VzdzJiU0FoXzlJSmFhR3p1dw?oc=5",
+"ozet": "",
+"kaynak": "https://www.mvapulse.com/",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Gaotu Innovation Launches GT‐D‐126 All‐in‐One Solar Patio Umbrella for Commercial Outdoor Venues",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTWRZLWpETUJHbmVHLW41US1rLXdEV3hvLVNZMEEtNzNYd0dZTTlSUU44dnA5b1Z6SVlyT3k1M1ZNTl9HNlU4RVlWRWk5dDJOMUpVX01NeGtIUG1jVFZWaGJsLVJwN013NHdQa2NOYkdsdV9OR2pEZkE0NlVYV0s2SGRyTG1INkxmeVJNMTFzNm4?oc=5",
+"ozet": "",
+"kaynak": "openPR.com",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Council Passes GRID Act to Curb Utility Profits",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdTUyMlVSWG9MNXUtWWtKTUJEN2thRmd1cEpfNWxIaWNzbzNhLUIxUXZjZU81MHZOOEo2X2JBRzV5dEdvcEVWTjBUb2gwM3BveTd6WW5CTGM3REg4cnZ5NnI0THdjNy0zMmtmN3Y2T0NKNEY0Mzd5U012Wkx6TVF2VDJ2OGFBOE0?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-04",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Guest Idea: A Renter’s Guide to Plug-In Solar and What to Check Before You Buy",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNHVfVWdnN1J0dEZoQVRXTEh1RDg0dGxxMHhjRE9DRWhvTVgtbFBYRWVUS2JRdFI2eUZMeTF1bnRtenFUTVd3amxxMTRqMVdISmcxbGFqQW1VbGZmNWxfZjZvMkxLMHE5VlVfOVVMYWlQbjF6TzhLMzF4RkF2LVBDSVpaNDhpMGplb1pKVDFpSGM4NUdMbXBEcnpPM0w4WkQ0VDBVOGFQSk5wYjQ?oc=5",
+"ozet": "",
+"kaynak": "Earth911",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Plug-in solar",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOEJOVV90ZTNsenBCb2ptcm9aaGloQ0YwdWFmWXp0ajR2N3kzdTdsdm9nVXFib0kyeTZ6TF9GZElTWjNYRlk0N1JFY1B0UzZZVDA2Skp3SzRoeUY4bnRHM28yWTJ6ZnhtSXBTLXMwbFprMlhPdG10YXROcXZ6N3NrSEo0STJHOXdIU0FUd2tVdkxKLW1WY09WYzdoYjM1RHFNVjF0MUlhbHF1LVMxTkpqSE5rVlE3M2FQZVNWdA?oc=5",
+"ozet": "",
+"kaynak": "LAist",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Pacific renewable energy investment: a prospectus",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUjRmWUhyc3BnSWZYakVSaHFObjhDMDNyWnpHS3ZzNFFQRTNaaXZlQktRUmI5c1Nud3hLdzM3aFlXRGVrR1Q1YWNGbWJsQ1lsa1NsTHhNVnJQYXA3WXNnZEZEV05qUG5sdVFFMnpxTnNfMHhvdDh6VFRac1lJODQyM0s2dFJWalU?oc=5",
+"ozet": "",
+"kaynak": "Devpolicy Blog from the Development Policy Centre",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Aptera's CEO On Making Its First Customer EV And What Happens Next",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0NuQmZFTGczdWlsai1iTldYOEtqWC1xQ1lVVEJZbGUzSVp3eVViZ1ZlQ1lkbjNsVlkycUZzUUx1Zm91VzAxS0M4bkZxYnE3OVNtekRTamRyYnNVZUdYeTgyWUVsR0FKOFhYZGp5RmJ6ZzFIbzlJaUFkYnZaR0JhVWZuUVE?oc=5",
+"ozet": "",
+"kaynak": "InsideEVs",
+"tarih": "2026-12-06",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Twenty years in the making: Radical 640km solar-powered Aptera EV finally enters production",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdTl3TkhyUm4tUnljVEpFT3pudGloTGRXZXh4Y1FYWEhzdU9lY2s3VEZIOVdyUXAzNl82WHBuQ3hFMmJoVi1jaE1lWHFCY0hWeV9mU3ROcl8wUGJndENtUTlraGgwamw4dHZnQV9KY0dvbUlnYTA3ODJZVlZEYUMwdW01Q3Zob29oeHF5VFVkUzJ3bjNoVV9wdkd1V05iWFk5Qm5MQ19QZmRaUk9sSkR6NFZwOG5LWE0?oc=5",
+"ozet": "",
+"kaynak": "EV Central",
+"tarih": "2026-12-09",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Hochul praises Ocasio-Cortez as 'new voice,' stops short of endorsing her to replace Schumer",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWVmRGhfaWRwUzBCUkpvVHQ4cENEUExEOVc1N3BoaHRYRnJXOHdTZTNCbFp4bmlwQ2M2SWY5dEFDSFRXTXVBOERDZ0V4b0pwaFpod2tJaEczVE9uY2dJbzBuR2dZZDZ5WVNKaFgtMGlNalpHZ1pqY3ctRWJ0ZDFhX3JoLTZRbkwtaUpfVExSOGd1ei1YSU50d0R3am9iQTBjMDk4bWl4YmJ3T29PN2c0UQ?oc=5",
+"ozet": "",
+"kaynak": "Auburn Citizen",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "UK residential batteries are on a charge",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVVUUnFpVUhZOHJ3bWpieE40VnZOYmE2WjRVajVQdU91VUpwQTYxTnRtc2ppUUVxb1ZjNEFhUnlOczA2cTY5aW5MT01Vc29JY0RRa2xleEpSTDBqcTgyUWoxamlXTUdrQkM1ZGRZdEhrR0J3QmpYY2NLcWZ6QmM1X2RnYw?oc=5",
+"ozet": "",
+"kaynak": "ESS News",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Petition update · 150 signatures in one week at a crucial moment for NYC security officers",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOakJ5eFFad0ptOFRLcDBuc3UxajROd0JLLUVGbTVhMnFic2dJckl0a1V0REIxWS1tazhiMUxNS0JDVXdXQXkyUnFmdE4zM3pQNjYzY2FReHc3dFEzVWRfZkh1S1JQSkUyOTgyQl9wX3lPeWFGb3NNZWxsb3BBWkZuZXhFUXJTSE1TbTRWS1lfeFJhUmJSSFVBbHFsQzZ2Mlg1clJkMDVFdXM1cXBJUC16WlV5THVXZVRVTGhSa2RPOA?oc=5",
+"ozet": "",
+"kaynak": "Change.org",
+"tarih": "2026-12-06",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Quadient Installs Solar-Powered Parcel Lockers in New York",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUZpaHY0VjRqTF9uNjlpSXZsZk02cEx0ZDNscU02Q1JPRDMyd091NkxSbUtMOG02LUZJNF9WZ21XM0l6U1hUWWROb3ZxZlF2UU04Mk1VVXZDNmF2M3FaUV81a0hQTUVGRGUwT1hwNGk5MVdZRmpnZHJCb1NUMWxuSGVJTzlsclRpMDhB?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Comrie Bill Would Bar Battery Sites in Homes Areas",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQck1QNXVhZ1hmbTNiaDlJRU0zRGNJMVdrbFFyNWhlaUp0WGJyTnR0VEhfd19WdlBqRlRqVWpKZ3g0OUdteXIyWmRjaEFoMzZ3U2RTalJKNjVwSlh0Smd4YVBuVkZLR2NKbnM4b0FYNHRFVUQ0eDFwYkdZZUNCR05qdGVJc3ZaUXBXSklVMmp5YjVjSjFWd3c?oc=5",
+"ozet": "",
+"kaynak": "Wisevoter",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Governor Gavin Newsom signs landmark solar package to unleash more clean energy in California",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTk5JMlRJN1F5MTJvd3EtREpUeXNWejlDT0FZdXVYTklVbkhUM2ZMNkdEbHZiY1RkNURVZnM0enRQNllVVHdhc3UxZGhueExRd3Z3NzhEak13NWNlTy1PSnlNdllmUmV5eUV3Rkt2YTVOd2lkSHJBUTZna05mbW5ZWmt1amctMWhMajFjWEM5UU5uczNXWklrN3ZCZjFXc2kzczhkcVQxZ3hUNFVxLUZQb0c3NmpuY1ltNU9iMDdMemZVMmZ4WkVB?oc=5",
+"ozet": "",
+"kaynak": "California State Portal | CA.gov",
+"tarih": "2026-12-08",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Engineers develop flexible solar film that captures sunlight from both sides",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNjJKM0tTWER2djF4UEVRQk5WcUxaYW95ZXpGTUo4bDRmSTZfbUVaZXB4THFqS0xCRGI4Y3AyV2E4ZTlTdFFpT2JyaGlIVkdkVzdoc09VUk1IYldkakNGeUsxYkEwVm1wYkpPckQ1MzR3UlVSd0JLSWJVcUV5dTAtZ1ViNTR6ZDhH?oc=5",
+"ozet": "",
+"kaynak": "The Cool Down",
+"tarih": "2026-12-09",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Renters get 10 years of home energy bills covered as UK development sells surplus solar power",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTljMTJ4MTdFbjh5dXZ0cHNfUTRDTnphaGh4aVBxTXkwR3Q4cFZ5TzJObllrcUJUejVZT0tLS0dhci1NMVFLSFFZYXhXMVoxajRoOHBYemhLenNuSXlaOGZzbmF3VzdsdXBVNzB2S3F1TlZONEtKNTg2NWctVVdnNkRVMlVKUQ?oc=5",
+"ozet": "",
+"kaynak": "The Cool Down",
+"tarih": "2026-12-07",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "California's new software tax will add 11% to some subscription bills starting Jan. 1",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFBFbTMtTXJHN1ZuVDlZbjRnc2htRXlVell2ZE5YeWtINDdZOE1PU0VxU25TdV8zS2J3TTNMVDZsUlRvX0QtMWx6aUFCNHQ2bFRvdEtHUS1aM2IyNTFRTWVvMFdReEhYWFNmMWMtWjd0RVNPc3Z2bklmQVJlZXNFeUdqT1ZLMWM2bk14Z2Q2Q3k5OEZQVkE?oc=5",
+"ozet": "",
+"kaynak": "The Cool Down",
+"tarih": "2026-12-07",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Why we actually should put solar panels on fields",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2FxY3ktd0hNakFyR0xKcG4wVTlZVEVMTkV0c0JHRDZkcXZzVkVod0ROV1N4UGhFTmFWdGxaNEd4UnVzVlBWZXFaeVEzYndueEtkb3RZemtvd3d3MWJOUndoZXJuWHctaHFEQXZBY1JQZ2dBMWN0SUxYLVVkdDF2cWNjNjJiWTZUVXVFM1RadUpVY2NLV1VMNVZER3N2VmphWHNpak01WXR2UQ?oc=5",
+"ozet": "",
+"kaynak": "Daily Kos",
+"tarih": "2026-12-05",
+"dil": "en-US"
+},
+{
+"tur": "haber",
+"baslik": "Community Solar and Microgrids Bring Resilient, Affordable Power to Local Communities",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUUpJZEJIZ2Fnbnk5VF8xNWRralJrYU50NkJON2pINXoxbE9lTnpqYjBiNFNoNU8wSG5jeHhIaGdpZ3RXdC1Fbl96QjJ0V0EzNVFYSG5EOFdTaHY5Tng2c3daOElxR2FuY0F5QWtRT1l5dG9iTWxOMHJyX3ZVLWdQUTNib2VxRHZNUDRpOElaMzJwbWhBZm5XTWZLMUxnWjlZazFPWWxzZ3RwbDM1Ynh4Tg?oc=5",
+"ozet": "",
+"kaynak": "SSBCrack",
+"tarih": "2026-12-05",
+"dil": "en-GB"
+},
+{
+"tur": "haber",
+"baslik": "Powerness-Balkonkraftwerk im Angebot: 5 gute Gründe für das XL-Solar-Set",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPXzd4UU5rQVNpVHlyUUJCQ01ZbDZzOEVoZl9LTm5hUFdfOGZDdk1yRHZxU3JuaDdLRV9WbTJybERSanl6bWlIWkZ1T255ajVZQjZqb0M2Um9aY1dxTDdwM2tVUTEzUzdVeW1hdy1sMGhBOXBPaG8zVWRGWTVyTnBDS2d0SFVMZ1hNeGQ0SjFrWmpHVUgwUVBBckpJQlowN1UwTmVWVVJSMXBTQVkyN1JxX0dxaVp5TERnTTJUMDNkNmRMdmR3?oc=5",
+"ozet": "",
+"kaynak": "Tagesspiegel",
+"tarih": "2026-12-09",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Solarway haut EcoFlow STREAM Ultra X raus: 2000W Balkon-Solar mit 3,84 kWh im Deal",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOajBtRzlYSHFpQTRjNFZLdzBWekFRRFFmSmlIbjdjb1J3WUVWSkladi0ydEtOdkdXNWJURXU5MEpnVXpOZGtZRUkzRDhXa0djS2RjODkwTElhRV9HZUdjaERXTDdqYXduM3VwWmJzRFpwWlA4MnFFQXdrWnN2dmJWWWpKeHZkTUg0WXQ1eVNFVGRieG81cDBiNjcwZV93dmNNUWxBWmNzNU1NYzFfV1hMX0tFLUZUSWhxLXEzUDBYMzdmX0YydS02cTVKX1libkM3?oc=5",
+"ozet": "",
+"kaynak": "inFranken.de",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Bis zu 2500 Watt Einspeisung: Dieser geniale Anker-Speicher stellt alles auf den Kopf",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMW9SU2VXNlVKU1U0ZmxLMEE3SzI4WG1kbW1KRTNQZnpQeXVFcHB2R3g1TEIxQ2l3WDhHcmlROFJ6YV9MU3BOSGN5cFlsRXlWaXF6bVplcUd1aFRENHQ3em50YzJHWHpMYjM4WDdRSTFVSnRNUDNRdnNOVTZ3R1pJamZhclhBYlBoYnB6Y2ItLS1QREFsODlWMWZVSjJFMzJRQURLV0RUNUI0a1dDd19hLTBLdWo3YXoxa1FkQXQ5a1VmN1B5UUVZ?oc=5",
+"ozet": "",
+"kaynak": "inFranken.de",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Balkonkraftwerk mit Power-Upgrade: 480-Watt-Panels und Anker-Akku ab 1.399 Euro",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeUNJeEhsRWNqTWJoV3RsX0tSaFk5el9lZXgwTENqOTlTMTNoekFUSy01dGdJX0FUR0RfVTFjTnNSMTVTLVpBOGZ3dFRVZVNHSE1oRnROUmcwRV96cTEtWVhuc3BvSzlLdTByNFVCVF9QUHBtT0s5cG1EVUUyWDNRc0U4bHBvNXExbXdsVDJpRXQ0WjR0MXVFQlJ3T1FsQk1XX2RTaEFrZTEzWDc0NDNHblcycnBKX253TnVjb1ZaajcwQUQ0NE45anlYZGc4MFlic2c?oc=5",
+"ozet": "",
+"kaynak": "inFranken.de",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Balkonkraftwerk mit Speicher: Vier beliebte 2.000-Watt-Sets ab 949 Euro im Check",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlNQRmkxQVlHNGd1SFNnLVdRNERPQ21MaXJ2Ny11eUl2YkYwclQyRkdaaWtMN0UyYWJsbU1RQWFNdUVocGxvQ1JTUDBaYWZuUXJuNDVXek1TN1dTUUgwbUQ2aXBhMUNHblhBeTZPTC1sOEEweWhCUEtyb1FmelNXb21ieFNJNHU0OFh2c3hKTUxISlZNUjFadkI4cENhbFNXMTktY1pGdXpQUG9MUkw5S3Y0ZWNDQjlvUDRtY1NMbUF1eVZuY213?oc=5",
+"ozet": "",
+"kaynak": "inFranken.de",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Hands-on-Test Jackery SolarVault 3: Verarbeitung, Bedienung und erste Eindrücke",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWVrMmxYSlprZnJRTWg1bk93MXRvTTFtQ1c2QUZhVlRwdnEtYWhyZ1NCZkdSYTRVUGxfZ0tVNzdncmthTDFhRXNrM1M2R2tFbUNpc1pYT084U080VFdHdlBxbWszYnJhN3BRUGpXWEc0WTFrVTBraDRQWk5GendYZGFsczVoY1dqSDV1MG5JTTlmMlFkYUpMOWlTZjFieFlkUG1qX29xLTJEUnlYNDVXeUtSc1dPdmJmRnRMTg?oc=5",
+"ozet": "",
+"kaynak": "inFranken.de",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "EcoFlow STREAM 5000 im Preis-Check: 5-kWh-Speicher stark reduziert bei Solarway",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQWxtZEIzcFJPSlROdDFmV1lfb1ZYSUpTcGJSZi1PSUpuYVNhS2dTUWd5TExVZ3RpRm5FckRDOHhwNE93T2ZtaGhMRWJBbkJMZlNYb2p4bXVQSTJLTW5GRTh1S0QybHBGYXhHbExpNTdscXdvX1FwRkxHdzVvb1BqTlNodlBmbGhRVmdRY0M0RS1ENkVlMHhHMlZqZjRHa3lhWjdWWERWSFU0ZzhlX1RMNnZfNFR5aHJIeFU1T203QUJaZDFiSDFMdGtvVQ?oc=5",
+"ozet": "",
+"kaynak": "inFranken.de",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "Solar-Wahl leicht gemacht: Die besten Sets von Kleines Kraftwerk im Check",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTFZhVGdPc1RwSnFRUkVET3ZWUjRkY19HX3RHeUhwX1h0N2RlWnpQUkJmdVpGUTl6aHFWZW9JUVNvNjZiREdvQ0h3U2huYWxqX2VEcnVKempKcG9nV1MxX0Rtd2xHSVpiOVJlTE1pQThaS2dVRmUxSkF4NEl2UV9wZ2Z2TDl3N19BYkx6ejJxbmc2SHIyR0FDNjdLVXdjR3lWMVlhRXh5NGducEtOa0hwOXBicDZZNm1Fd1VETWMxWnd0QXE2RWV3UHRnSHdtYmw4V25ULXZhWEdOZkxzd3JxNEZBZWk?oc=5",
+"ozet": "",
+"kaynak": "RUHR24",
+"tarih": "2026-12-08",
+"dil": "de-DE"
+},
+{
+"tur": "haber",
+"baslik": "« On devrait diviser par deux notre consommation d’électricité » : dans les Mauges, ces habitants optent pour les panneaux solaires",
+"url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNN252SFlhcU9FM2RqN2xoS2RWVWNQd1hYVU5nUXBFdkhjRTNCVzg4TWdBS1F5Nkw5RG5HbVc4REJsdU5NT0p1WTZhRWc3RkJYQXN3aXBRd3BnbG1SN1VISGJaRGhqejBXa1lUcGV0ZUs1RVRzQ3lvaGpfSnUtVC12d1ZxLTNlYmVNdHEycG9JSDhhZHN6aTl0bUZEMEF3OGlTdUNBRURDc0RWU2otUmxqUktGQ1RrTGpYekdaMUVZdTY2M05XYWZyVWlXeUw0X3BLS184T3I4V0NBZFRvRG56QWIwRVhjRVlSNDFSUTAzTXBIYmxTelB5Mk83ZjBMOVdmWGRVMld4eGluS3kxcEJwZWtjRC1WRHRoczRwRnpyUlR0WEVZdi11RFBlWl9xYmpfa1pvMTVXR0dSRVhDcFdHRWRBSHdVSzhzRVRpNQ?oc=5",
+"ozet": "",
+"kaynak": "Ouest-France",
+"tarih": "2026-12-08",
+"dil": "fr-FR"
+},
+{
+"tur": "haber",
+"baslik": "Balconi che producono elettricità: in Italia il primo condominio con parapetti in vetro fotovoltaico",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZXNxUHdkV05wRklLdllmWTZvVkVjOGo2OXBsdWtuMWl3T0E0RDFaeFA5UDFvMy0tazNRUEllanlBaWllajd5LV9tNjhOakZKdVRyaS14b1RqVWpJLS0xWHNnQ1Z0MlJrYWlCOHBXcmZrZHhMRGhpQXRXRFJRYW1laU5mQy1kdEpxVU5nRjVIc19PM0cxZ3NOTllCUG5fZzhPRkM4WTlocG9RbEo2eUJrR1o5aWl6MHJRUEx2QkdZRWVnSUZjdmpnTllCS2xDV0kzUnlV?oc=5",
+"ozet": "",
+"kaynak": "Pianeta Design",
+"tarih": "2026-12-08",
+"dil": "it-IT"
+},
+{
+"tur": "haber",
+"baslik": "EcoFlow STREAM 5000 da 2.499€ a 2.199€: accumulo e pannelli per il solare di casa",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOWh6Y3YzVzFaU1ZFendNV1dxNTdnWElLVEdzWnc0R0dEdE5wY0YzOUtDZmZDTFpLd0dnbnlSUnFuaXFpY2Jfd3loMllGS09vQ0swWDk5cXFyQVdjSDJ0bW9XWTI3SHhjNzVpd1hFWFFmUG41LU96RzlzX0g1cm1jSGZESTJ3MXNCTjVUeU9wSjJxREt5TTJhdjF1NUhOcG1yVUVnRUlHTDI4cktWdzRj?oc=5",
+"ozet": "",
+"kaynak": "Tom's Hardware",
+"tarih": "2026-12-08",
+"dil": "it-IT"
+},
+{
+"tur": "haber",
+"baslik": "La justicia avala que una comunidad obligue a un vecino a retirar la pérgola de sus placas solares por sobresalir de la fachada",
+"url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQd0VsMVI3bEJGRUxyTjhRZUpKUndVbXVIcXV2REJGTVhGTUE2OEtUSjJUOTFmdEhTY1B1cWxUdndOWWxwOUlNSlQ1bXJ0dGN4Ym81MjJ1UklSU3NBUkwzMFppQ3VKbzlGLW1ZSGhHaW8wWDFwLUlYSjNhdHhvS2U3eW54WkR6dllvaGZUcmlOQWttX3dldWRRNi1lWGlRS1F1QUQyOW1ycWZOOXdMa2RIQ2F0eF81WkRrOTVoeGVnLVJQX2R2U1JPc24tTGRlT2ZpRThacGNUcUpaeGlUb3FEN2JTQV9PU3UtOWdsazFpZEd0bk9CdWJDaVBjcHBXOE53Y3M4UktqenMwVHktSkZlRlRIOVRuQldGX1FtX2twRQ?oc=5",
+"ozet": "",
+"kaynak": "Economist & Jurist",
+"tarih": "2026-12-04",
+"dil": "es-ES"
+},
+{
+"tur": "haber",
+"baslik": "Ayudas a las actuaciones de rehabilitación energética de edificios residenciales y viviendas - PRTR",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVVlT1RPTHdkSXY4RVJKVEZCLWk2X3lEb0lhNHRySkxUanNHdmlTOXVFVnBWSGFEaFR1azJTTkVDRm92MXUyQjYyOWUzNXRhMkdkRGRoaE9POHBfSnFBUWx4UTcwck52TVRUWnBvT0VWc2JnUEV5bUt5b2JHLTg2RngzYl9ZYWRtQ2xFUmVFcmZZZUlVRV9wMzE3bE9UMzN5ZDhuZ21oTm1WSXFvY0c4azBKVjh5YkRpZGVuYXh3?oc=5",
+"ozet": "",
+"kaynak": "Comunidad de Madrid |",
+"tarih": "2026-12-02",
+"dil": "es-ES"
+},
+{
+"tur": "haber",
+"baslik": "Las luces de colores en el balcón por Navidad pasaron de moda: la tendencia más elegante de 2026",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNlRPVTFtM2sxMzlEcTlmY01NbFpOaHNMVFpNTk5hNU0wUEJubkdYWDctbkdMMTJUR0hZNkJrWEJnQVh2MTJFQXIzakg0bjBRWEtBZXJYZTRPYnVHVXIyYjBUZS1oU1FXbVVnVFBxMmlIV1RuWVBJc0lOS09OcWlrQ1pxbDY3RVFlQUM1Mnh2NEJXSzVUYkFPNGVkT2dJWEt5M0I4Sl9UR18wVktFclZfMVF3dGREYVhTT05DUDE2QXpmWEt4dTAyUm1IUm7SAdIBQVVfeXFMTVhUdGlpMWJZVVRSbTVEaDVnd0hOZlhmUWZtT1ZGa0VPX0p1NVFZejktSEx5NzlrV2ZJR0l0Q0YyRzh4YWpNcWtsQmtkYkhxRU80a2tXN2lWVkhwQzNuMGhDQm1yWHQxNlR5aC1pUVZvdk1LUEhEZUpQRms0NkdzRFZydEhJYjRvOF81T0ppVFFJQmw3MnB6aW92TEFWVTBneEF4cGlYRXdDUDQzZVhGakMwZFpGRFpoS2UtZWpZU2ZRMWxwblpDaDI5WDhMVERVT1Fn?oc=5",
+"ozet": "",
+"kaynak": "Vozpopuli",
+"tarih": "2026-12-03",
+"dil": "es-ES"
+},
+{
+"tur": "haber",
+"baslik": "204 Casas y pisos con terraza en Tordera",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMm1SSDUxUkZuSElpTHprNTNqWXRMMkRPMjhHZ2ZZbUlmc2FlYVFOWkwtcUJuUGpUU1plcldsTHJ3d3hxeU44MmVSck9HOUJFcms4QzAwelg1Zm5CaTRmSjE3N2RkN2V1UHdBaTdJcFRQQlhjTGZwZWhQYVVFTGRYcUs0Nlc?oc=5",
+"ozet": "",
+"kaynak": "Fotocasa",
+"tarih": "2026-12-06",
+"dil": "es-ES"
+},
+{
+"tur": "haber",
+"baslik": "Una batería que protege tu nevera de apagones: tras 6 meses con Bluetti FridgePower me parece una idea genial",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdkNsVlUtaTBqelZYNC1ndnVXQzBZaEo2ZlRZTUxWX2VSZVo4MnN5R3o5TFJGX0ZmUEMwOWlJVThFTE05eGpxVzFTWlZYSEJjUWhSME4xZDNfX1JGV0dkNHpUdXVUMHQ5ZzBKTnZPRHpqc1U2QklaTWJjX09HWE5YZDZVeVlMWWRFQmdRUlgzcw?oc=5",
+"ozet": "",
+"kaynak": "El Grupo Informático",
+"tarih": "2026-12-02",
+"dil": "es-ES"
+},
+{
+"tur": "haber",
+"baslik": "Crearon un motorhome con pileta, hidromasaje y terraza: recorrieron Sudamérica y ahora van por la Antártida",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRUZIeFhqMm1LZk9ob1MtelAxZzFKLUprb0ptbUtZNnR2VmRZX1BPQ2RvMG9tWkl1eTdQZFpESi1DLUk3SHgyQXJxX3VDYUpMR2FIT1N6dW1VVTU0ZXZWcWIwYW1VQXh3OXUxRlFKNkt1UzZjZWxHRGMtZmI0TDRYc0M5YmRTLUFmR0NVR01NOHNIcTNmYXVUdllKdHdGQzJSWnZXVDZOX3duMXBQdGpkN2ZLNWVZQWRGcjZ3YUZQbzBSdEVGQXF2NWh0a0MwMVF5X2RYUERQUkUyMlB4ak1TQ2d30gH8AUFVX3lxTE15RmpWaUtEdWlMMEF5LTRnenZBNzBULVdCaUtrYk8zUi13MnR1aGNYUHF6NHFFTy1COHc3RmxYMWFORFBmS210SzFhWHB0WGllei1Tc3p0UVNfTjdVb2RoUWlkZWJZc3lIUkh6R291WXo5aWJIUFZNLUMxQ2VkdGx2bzE1TWJ6WXFRVnoyQ3R2bmxSVUR1Rmc5R0IyRFZZNURyLWRZdlV3WEp0cFVtZWRLc0ZrWDRwVE1qV0YyNWE4VFZKZ2w1R3AyWW45WUphUEtaOGhGXzY5ZFRpVWcwQlpfaG1PSVpYY092and3ZkpPaWFVRXFyY2xxN1R6ZA?oc=5",
+"ozet": "",
+"kaynak": "El Cronista",
+"tarih": "2026-12-03",
+"dil": "es-ES"
+},
+{
+"tur": "haber",
+"baslik": "Un nuevo sistema solar con baterías busca llevar electricidad limpia y autónoma a los hogares de EE. UU.",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUkY2VmJMWDVVYXBIQ25FRmE4aFZJVWp6ZHcxWjBPZDZkcFl5SlI1dlBsbWtVMDJHbVB6YzQwREZkT0JnZElQZDZLM1Nob1Nvd21TZnc2ZEg3VHlnODNpUkFqZC12bTlxNjdvRF85QW9SQUdvZklnakNpSklHUkV3YQ?oc=5",
+"ozet": "",
+"kaynak": "EcoPortal.net",
+"tarih": "2026-12-08",
+"dil": "es-ES"
+},
+{
+"tur": "haber",
+"baslik": "Çelikaslan, Yenilenebilir enerji gücümüz artıyor",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmUxVUg2aGViak5OT1h1X1VXWjF4Y3pqQ0ZwWWc3MU5Tbmd6NEthRGF4RVNDbk9zeTlCUll5N3J0OXBKcWJmeWJhMEN6TWhsN0lWMW5OR1dNS00zYTBWd1NwYjY1VVRqMFpSX3FLSm5XdjJrQ2hpVC03aXdPc25LTndTbEZHSTRmTF91a1F30gGLAUFVX3lxTFBTRllLZXNhT1JscXFUZ3h5QnFZNU1FM1p1UWd4MlFkc0dxZDJlVjZtWDZzMEJlaElCbjVRelBteDhkZ0FERFc0dEUtdWV6NjAweU9TTW12YVFTRHczb2hraVkxWDRjNDZkSkNFMDE0ZFloOVc3ZEVmTDMwZi1YTzVxQjM4VGMzSDQ2b1k?oc=5",
+"ozet": "",
+"kaynak": "Gaziantep Haber",
+"tarih": "2026-12-08",
+"dil": "tr-TR"
+},
+{
+"tur": "haber",
+"baslik": "EPDK yönetmeliğinde değişiklik: Geçiş süreleri 2028 ve 2029’a uzadı",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbHJfbm5KYktOaXV0M2VUYVU4eXdodDNsQmw0M0kwR1pWOFpjOTVSV1NpUDBfaDQ1cG9sX3BPakFlb3FNbThtd3VYbWlac25XMWt4TTk3T0kwVk1YZGhoQ25wc196ZFJXZUZLNVBPNDh6cTU0Qm9BanV6VEdEZ3A4MTJ1cWRBS3cxZ3pZeHg5NDE0eGM1ZXUwSlpFRUd5QzdCU25vWEZNQV9MUUdPajdoNlZB?oc=5",
+"ozet": "",
+"kaynak": "Haber Ege",
+"tarih": "2026-12-06",
+"dil": "tr-TR"
+}
+]
 }
